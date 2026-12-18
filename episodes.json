@@ -45,6 +45,46 @@
       "commit": "be89f1cf034e9aea957041d60da7d374f2ed8b4d",
       "reel": "https://www.facebook.com/reel/1221841314048978",
       "date": "2026-12-17"
+    },
+    {
+      "id": "005",
+      "slug": "photo-discrete",
+      "titre": "Photo discrète",
+      "date": "2026-12-18",
+      "heure_tahiti_prevue": "08:00",
+      "etat": "en ligne — Reel à publier",
+      "description": "Crée une copie JPEG sans coordonnées GPS sans envoyer ta photo.",
+      "application": "https://vaiariitepa.github.io/atelier-365/photo-discrete/"
+    },
+    {
+      "id": "006",
+      "slug": "relais-benevoles",
+      "titre": "Relais bénévoles",
+      "date": "2026-12-18",
+      "heure_tahiti_prevue": "11:00",
+      "etat": "en ligne — Reel à publier",
+      "description": "Répartis les créneaux en fonction des disponibilités déjà recueillies.",
+      "application": "https://vaiariitepa.github.io/atelier-365/relais-benevoles/"
+    },
+    {
+      "id": "007",
+      "slug": "cadre-tranquille",
+      "titre": "Cadre tranquille",
+      "date": "2026-12-18",
+      "heure_tahiti_prevue": "14:00",
+      "etat": "en ligne — Reel à publier",
+      "description": "Dessine des marges vidéo en pixels et exporte un guide PNG transparent.",
+      "application": "https://vaiariitepa.github.io/atelier-365/cadre-tranquille/"
+    },
+    {
+      "id": "008",
+      "slug": "tiroirs-sur-mesure",
+      "titre": "Tiroirs sur mesure",
+      "date": "2026-12-18",
+      "heure_tahiti_prevue": "17:00",
+      "etat": "en ligne — Reel à publier",
+      "description": "Compare deux sens de découpe pour préparer des fonds de tiroirs.",
+      "application": "https://vaiariitepa.github.io/atelier-365/tiroirs-sur-mesure/"
     }
   ]
 }

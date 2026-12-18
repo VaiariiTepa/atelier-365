@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Répartis les postes d’un petit événement entre bénévoles disponibles, sans compte ni serveur.">
+<title>Relais bénévoles • Atelier 365</title>
+<style>
+:root{color-scheme:light;--ink:#22352d;--muted:#4e6155;--page:#f0f2e4;--panel:#fffdf0;--sage:#d6e8cc;--lemon:#f7dfa2;--berry:#853454;--berry2:#65243e;--line:#a9bba1;--shadow:0 12px 27px #2c50361f,inset 0 2px 0 #fffefb;--focus:#3447a8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 0 0,#fbefce,transparent 45rem),var(--page);color:var(--ink);font:16px/1.5 system-ui,sans-serif}.wrap{max-width:68rem;margin:auto;padding:1.1rem clamp(.8rem,3vw,2rem) 4rem}a{color:var(--berry)}button,input,summary{font:inherit}button,summary{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}button{min-height:44px;border-radius:.8rem;border:1px solid var(--line);background:#fffdf4;color:var(--ink);padding:.48rem .8rem;font-weight:740;text-align:center}button:hover{background:#fff3ce}button:disabled{cursor:default;opacity:.5}.brand{font-size:.77rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}.hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1fr minmax(0,240px);gap:.7rem;padding:clamp(1rem,4vw,2.4rem);margin-top:.75rem;background:var(--sage);border:1px solid #a8bc9e;border-radius:26px;box-shadow:var(--shadow)}.hero h1{font:750 clamp(2.05rem,6vw,4.4rem)/1.01 Georgia,serif;letter-spacing:-.055em;margin:.24em 0;color:#263b30}.hero p{margin:.6rem 0 1rem;max-width:34ch}.icon{align-self:center;width:100%;max-height:190px;filter:drop-shadow(0 7px 2px #34573d30)}.mainbtn{background:var(--berry);color:white;border-color:var(--berry2);box-shadow:0 4px 0 var(--berry2),inset 0 1px 0 #c4799b;padding:.63rem 1rem}.mainbtn:hover{background:var(--berry2)}.mainbtn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--berry2)}.kicker{display:block;color:#344c3d;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;font-weight:850}.box{margin-top:1rem;padding:clamp(.85rem,3vw,1.5rem);border-radius:22px;background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow)}.box h2{margin:.05rem 0 .15rem;font:700 1.7rem/1.1 Georgia,serif}.muted{color:var(--muted)}.box p{margin:.32rem 0 .75rem}.item{padding:.6rem .7rem;border:1px solid var(--line);border-radius:.85rem;margin-top:.55rem;background:#f3f5e9}.fields{display:grid;grid-template-columns:minmax(7rem,2fr) minmax(6rem,1fr) auto;gap:.45rem;align-items:end}.fields label,.person-name label{display:grid;font-size:.83rem;font-weight:780;gap:.15rem;min-width:0}.fields input,.person-name input{display:block;width:100%;height:44px;border:1px solid #839982;border-radius:.55rem;padding:.45rem;color:var(--ink);background:#fffdf4}.options{display:flex;flex-wrap:wrap;gap:.3rem .5rem;margin-top:.5rem}.options label{display:inline-flex;gap:.35rem;align-items:center;min-height:44px;max-width:100%;overflow-wrap:anywhere;padding:.2rem .55rem;border-radius:.8rem;background:#e7edda;border:1px solid #aaba9f}.options input{accent-color:var(--berry);width:1.05rem;height:1.05rem}.options label:has(:checked){background:#e0eed2}.person-name{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:.45rem}.buttonrow{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 .15rem}.banner{display:inline-block;padding:.15rem .6rem;background:var(--lemon);border-radius:1rem;color:#564016;font-size:.84rem;font-weight:800}.resultgrid{display:grid;gap:.55rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));list-style:none;padding:0}.resultgrid li{overflow-wrap:anywhere;padding:.65rem .75rem;background:#e7efd9;border:1px solid #aaba9f;border-radius:1rem}.resultgrid .hole{background:#f8e6ac}.resultgrid strong{display:block}.resultgrid span{font-size:.92rem}.scratch{border:1px dashed #849982}.error{color:#7f273c;font-weight:700}.output:focus{outline-offset:4px;outline:3px solid var(--focus)}[hidden]{display:none!important}
+@media(max-width:560px){.hero{grid-template-columns:1fr}.icon{display:none}.box h2{font-size:1.47rem}.fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fields label:first-child{grid-column:1/-1}.fields button{font-size:.9rem}.wrap{padding-bottom:2rem}}@media(prefers-reduced-motion:no-preference){.hero path{transition:transform .35s cubic-bezier(.22,1,.36,1);transform-origin:center}.hero:hover .paper{transform:rotate(-4deg) translateY(-4px)}button{transition:background-color .15s,transform .15s}}@media print{body,.wrap{padding:0;background:white}.wrap>*:not(.output){display:none}.output{box-shadow:none;border:0;padding:0}.output button{display:none}.resultgrid li{break-inside:avoid;background:#fff}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="brand">Atelier 365 · Outil 06</div>
+<header class="hero">
+<div><span class="kicker">Organisation associative</span><h1>Relais bénévoles</h1>
+<p>Qui peut tenir quel poste ? Coche les disponibilités, puis repère les places encore à couvrir.</p>
+<button type="button" class="mainbtn" id="start">Voir le planning</button></div>
+<svg class="icon" viewBox="0 0 220 190" aria-hidden="true"><path d="M33 25Q34 15 54 18L182 27Q200 28 199 45L192 153Q191 176 175 175L43 168Q23 167 23 150Z" fill="#3c5a45"/><path class="paper" d="M45 17Q48 6 64 10L174 23Q185 25 183 39L173 147Q170 163 159 160L50 147Q34 144 36 129Z" fill="#fff7d7" stroke="#a2a382" stroke-width="2"/><path d="M65 46L153 55M63 64L152 72M61 82L105 86" stroke="#a7b79b" stroke-width="4" stroke-linecap="round"/><path d="M69 115Q92 127 121 109Q147 92 175 113" fill="none" stroke="#a8596d" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round"/><circle cx="56" cy="112" r="13" fill="#b26e8a"/><circle cx="181" cy="115" r="16" fill="#d88862"/><path d="M175 115l4 4 7-8" stroke="#532b28" fill="none" stroke-width="3" stroke-linecap="round"/></svg>
+</header>
+<noscript><p class="box">JavaScript doit être activé pour calculer le planning. Aucun calcul n’est envoyé sur Internet.</p></noscript>
+<section class="box output" id="result" tabindex="-1" aria-labelledby="result-title">
+<h2 id="result-title">Proposition de planning <span class="banner" id="result-mode"></span></h2>
+<p id="status" role="status" aria-live="polite"></p>
+<ul class="resultgrid" id="results"></ul>
+<p class="muted" id="backup"></p>
+<div class="buttonrow"><button type="button" id="print">Imprimer le planning</button><button type="button" id="edit">Modifier les disponibilités</button></div>
+</section>
+<section class="box" id="positions" aria-labelledby="pos-title">
+<h2 id="pos-title">1. Les postes à couvrir</h2>
+<p class="muted">Ajoute un poste par horaire, par exemple « Accueil · 8–10 h ».</p>
+<div id="slots"></div><div class="buttonrow"><button type="button" id="add-slot">＋ Ajouter un poste</button></div>
+</section>
+<section class="box" id="people-box" aria-labelledby="people-title">
+<h2 id="people-title">2. Les bénévoles</h2>
+<p class="muted">Coche leurs disponibilités. L’outil garde au plus un poste par personne ; le résultat n’est pas une confirmation de présence.</p>
+<div id="people"></div><div class="buttonrow"><button type="button" id="add-person">＋ Ajouter un bénévole</button><button type="button" class="mainbtn" id="compute">Voir le planning</button></div>
+</section>
+<section class="box scratch">
+<span class="banner" id="mode"></span>
+<p class="muted">Sans compte. Saisis de préférence des prénoms ou pseudonymes. Les données restent dans ce navigateur si le stockage local est disponible. Aucun message envoyé.</p>
+<div class="buttonrow"><button type="button" id="clear">Vider et repartir de zéro</button><button type="button" id="demo">Recharger l’exemple</button></div>
+</section>
+</main>
+<script>
+'use strict';
+const STORAGE='atelier365.relais-benevoles.v1', MAXS=10, MAXP=16;
+const $=s=>document.getElementById(s), make=(tag,text,cl)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cl)e.className=cl;return e};
+const demo=()=>({demo:true,n:7,slots:[{id:'s1',name:'Accueil · 8–10 h',capacity:1},{id:'s2',name:'Buvette · 10–12 h',capacity:2},{id:'s3',name:'Rangement · 12–13 h',capacity:1}],people:[{id:'p4',name:'Lina',slots:['s1','s2']},{id:'p5',name:'Noé',slots:['s1']},{id:'p6',name:'Malo',slots:['s2']}]});
+function good(x){return x&&Number.isSafeInteger(x.n)&&x.n>0&&x.n<100000&&Array.isArray(x.slots)&&x.slots.length<=MAXS&&Array.isArray(x.people)&&x.people.length<=MAXP&&x.slots.every(s=>s&&typeof s.name==='string'&&/^s\d+$/.test(s.id)&&Number.isInteger(s.capacity)&&s.capacity>=1&&s.capacity<=4)&&x.people.every(p=>p&&typeof p.name==='string'&&/^p\d+$/.test(p.id)&&Array.isArray(p.slots)&&p.slots.every(s=>typeof s==='string'))&&new Set([...x.slots,...x.people].map(q=>q.id)).size===x.slots.length+x.people.length;}
+let db=demo();try{const x=JSON.parse(localStorage.getItem(STORAGE));if(good(x))db=x}catch{}
+const labelFor=(text,input)=>{const l=make('label',text);l.append(input);return l};
+const nameVal=(v,f)=>v.trim()||f;
+const button=(text,fn)=>{const b=make('button',text);b.type='button';b.addEventListener('click',fn);return b};
+function save(){try{localStorage.setItem(STORAGE,JSON.stringify(db));}catch{}}
+function refresh(){save();renderResult();$('mode').textContent=$('result-mode').textContent=db.demo?'Exemple fictif':'Ton planning local'}
+function build(){
+ $('slots').replaceChildren();$('people').replaceChildren();
+ db.slots.forEach((s,i)=>{
+  const e=make('div',undefined,'item fields');
+  const name=make('input');name.value=s.name;name.id=s.id;name.maxLength=60;name.placeholder='Accueil · 8–10 h';
+  name.addEventListener('input',()=>{s.name=name.value;document.querySelectorAll('[data-slot="'+s.id+'"]').forEach(n=>n.textContent=nameVal(s.name,'Poste '+(i+1)));refresh()});
+  const cap=make('input');cap.type='number';cap.min=1;cap.max=4;cap.step=1;cap.value=s.capacity;
+  const readCapacity=()=>Math.min(4,Math.max(1,parseInt(cap.value,10)||1));cap.addEventListener('input',()=>{s.capacity=readCapacity();refresh()});cap.addEventListener('blur',()=>cap.value=s.capacity);
+  const remove=button('Retirer',()=>{db.slots.splice(i,1);db.people.forEach(p=>p.slots=p.slots.filter(id=>id!==s.id));build();$('add-slot').focus()});
+  remove.setAttribute('aria-label','Retirer le poste '+(i+1));
+  e.append(labelFor('Poste '+(i+1),name),labelFor('Places (1 à 4)',cap),remove);$('slots').append(e);
+ });
+ if(!db.slots.length)$('slots').append(make('p','Aucun poste pour le moment.','muted'));
+ db.people.forEach((p,i)=>{
+  const e=make('div',undefined,'item'), row=make('div',undefined,'person-name'),opts=make('div',undefined,'options');
+  const name=make('input');name.value=p.name;name.id=p.id;name.maxLength=32;name.placeholder='Prénom ou pseudonyme';
+  name.addEventListener('input',()=>{p.name=name.value;refresh()});
+  const remove=button('Retirer',()=>{db.people.splice(i,1);build();$('add-person').focus()});remove.setAttribute('aria-label','Retirer le bénévole '+(i+1));
+  row.append(labelFor('Bénévole '+(i+1),name),remove);e.append(row);opts.setAttribute('role','group');opts.setAttribute('aria-label','Disponibilités du bénévole '+(i+1));
+  db.slots.forEach((s,j)=>{const l=make('label'), c=make('input'), title=make('span',nameVal(s.name,'Poste '+(j+1)));c.type='checkbox';c.checked=p.slots.includes(s.id);title.dataset.slot=s.id;c.addEventListener('change',()=>{p.slots=p.slots.filter(x=>x!==s.id);if(c.checked)p.slots.push(s.id);refresh()});l.append(c,title);opts.append(l)});
+  if(!db.slots.length)opts.append(make('span','Ajoute d’abord un poste.'));e.append(opts);$('people').append(e);
+ });
+ if(!db.people.length)$('people').append(make('p','Aucun bénévole pour le moment.','muted'));
+ $('add-slot').disabled=db.slots.length>=MAXS;$('add-person').disabled=db.people.length>=MAXP;refresh();
+}
+function allocate(data){
+ const units=data.slots.flatMap(s=>Array.from({length:s.capacity},()=>s.id)), match=units.map(()=>null);
+ const use=(p,seen)=>{for(let i=0;i<units.length;i++){if(seen.has(i)||!p.slots.includes(units[i]))continue;seen.add(i);if(!match[i]||use(match[i],seen)){match[i]=p;return true}}return false};
+ [...data.people].sort((a,b)=>a.slots.length-b.slots.length).forEach(p=>use(p,new Set()));
+ return {units,match};
+}
+function renderResult(){
+ const {units,match}=allocate(db);const assigned=match.filter(Boolean);
+ const holes=units.length-assigned.length; const r=$('results');r.replaceChildren();
+ if(!units.length){$('status').textContent='Ajoute au moins un poste pour commencer.';$('backup').textContent='';$('print').disabled=true;return}
+ $('print').disabled=false;
+ $('status').textContent=assigned.length+' place'+(assigned.length===1?'':'s')+' proposée'+(assigned.length===1?'':'s')+' sur '+units.length+(holes?' · '+holes+' à couvrir.':' · Toutes les places sont couvertes.');
+ db.slots.forEach((s,i)=>{
+  const who=match.filter((p,j)=>units[j]===s.id&&p), remaining=s.capacity-who.length,e=make('li',undefined,remaining?'hole':'');
+  const names=who.map(p=>nameVal(p.name,'Bénévole '+(db.people.indexOf(p)+1)));
+  e.append(make('strong',nameVal(s.name,'Poste '+(i+1))),make('span',names.length?names.join(' · ')+(remaining?' — '+remaining+' à couvrir':''):remaining+' à couvrir'));r.append(e);
+ });
+ const free=db.people.filter(p=>!assigned.includes(p)), backups=free.filter(p=>p.slots.length), unavailable=free.length-backups.length;
+ $('backup').textContent=(backups.length?'En réserve : '+backups.map(p=>nameVal(p.name,'Bénévole '+(db.people.indexOf(p)+1))).join(', ')+'. ':'')+(unavailable?unavailable+' sans disponibilité cochée.':'');
+}
+$('add-slot').onclick=()=>{if(db.slots.length>=MAXS)return;const id='s'+db.n++;db.slots.push({id,name:'',capacity:1});build();$(id).focus()};
+$('add-person').onclick=()=>{if(db.people.length>=MAXP)return;const id='p'+db.n++;db.people.push({id,name:'',slots:[]});build();$(id).focus()};
+const reset=(example)=>{if((db.slots.length||db.people.length)&&!confirm('Remplacer le planning actuel dans ce navigateur ?'))return;db=example?demo():{demo:false,n:1,slots:[],people:[]};build();$('add-slot').focus()};
+$('clear').onclick=()=>reset(false);$('demo').onclick=()=>reset(true);
+function toResult(){renderResult();$('result').focus()};$('start').onclick=toResult;$('compute').onclick=toResult;
+$('edit').onclick=()=>{document.querySelector('#slots input')?.focus();if(!db.slots.length)$('add-slot').focus()};
+$('print').onclick=()=>window.print();
+build();
+</script>
+</body>
+</html>

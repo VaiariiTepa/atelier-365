@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cadre tranquille · Atelier 365</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="wrap intro">
+<p class="mark"><span aria-hidden="true">◈</span> ATELIER 365 <span class="id">OUTIL 07</span></p>
+<h1>Cadre tranquille</h1>
+<p>Prépare un guide pour placer tes titres dans une vidéo. Ajuste les marges, puis exporte un calque transparent.</p>
+</header>
+<noscript><p class="wrap hint">Active JavaScript dans ton navigateur pour modifier le cadre et créer le PNG.</p></noscript>
+<main class="wrap layout">
+<section class="stage paper" aria-label="Aperçu et téléchargement">
+<div class="stage-head"><h2>Aperçu</h2><span id="dim" class="badge">1080 × 1920</span></div>
+<div class="viewport" id="viewport" data-mode="normal">
+<div class="sample" aria-hidden="true"><span class="sun"></span><span class="ridge"></span><span class="lagoon"></span></div>
+<img id="photo" alt="" hidden>
+<div id="zone" class="zone" aria-hidden="true"></div>
+</div>
+<p class="zone-note" id="area">Zone utile : 828 × 1496 px</p>
+<button class="primary" id="export" type="button">Télécharger le guide PNG</button>
+<p class="hint">Le guide marque les marges. Ta photo n’est jamais incluse dans le fichier téléchargé.</p>
+</section>
+<section class="controls paper" aria-labelledby="settings">
+<h2 id="settings">Régler le cadre</h2>
+<div class="field full"><label for="format">Format de la vidéo</label><select id="format">
+<option value="1080,1920">Vertical · 1080 × 1920</option>
+<option value="1080,1080">Carré · 1080 × 1080</option>
+<option value="1920,1080">Horizontal · 1920 × 1080</option>
+<option value="custom">Dimensions personnalisées</option></select></div>
+<div id="custom" class="grid custom" hidden>
+<div class="field"><label for="w">Largeur (px)</label><input id="w" type="number" min="64" max="4096" value="1080" step="1" inputmode="numeric"></div>
+<div class="field"><label for="h">Hauteur (px)</label><input id="h" type="number" min="64" max="4096" value="1920" step="1" inputmode="numeric"></div>
+</div>
+<fieldset><legend>Marges en pixels</legend>
+<div class="grid">
+<div class="field"><label for="top">Haut</label><input id="top" type="number" min="0" inputmode="numeric" value="144" step="1"></div>
+<div class="field"><label for="bottom">Bas</label><input id="bottom" type="number" min="0" inputmode="numeric" value="280" step="1"></div>
+<div class="field"><label for="left">Gauche</label><input id="left" type="number" min="0" inputmode="numeric" value="96" step="1"></div>
+<div class="field"><label for="right">Droite</label><input id="right" type="number" min="0" inputmode="numeric" value="156" step="1"></div>
+</div></fieldset>
+<p class="hint">Les marges de départ sont un exemple, pas des règles officielles pour un réseau social.</p>
+<p id="error" class="error" role="alert" hidden></p>
+<details><summary>Essayer avec une image</summary>
+<p class="hint">Ton image est affichée entière et reste sur cet appareil. JPEG, PNG, WebP ou AVIF, jusqu’à 12 Mo.</p>
+<label class="upload" for="image">Choisir une image</label>
+<input id="image" type="file" accept="image/jpeg,image/png,image/webp,image/avif">
+<p id="image-error" class="error" role="alert" hidden></p>
+<button class="secondary" id="clear" type="button" hidden>Retirer l’image</button>
+</details>
+</section>
+<p id="status" role="status" class="sr"></p>
+</main>
+<footer class="wrap footer">Sans compte. Sans envoi de fichier.</footer>
+</body></html>

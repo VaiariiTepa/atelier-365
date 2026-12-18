@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Photo discrète · Atelier 365</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#25213c;--dim:#564f6d;--paper:#f7f1ea;--purple:#3e2d68;--focus:#563a86}
+body{margin:0;color:var(--ink);font:16px/1.45 system-ui,sans-serif;background:radial-gradient(ellipse at 90% 0,#e2d7f7,transparent 56%),radial-gradient(ellipse at 0 55%,#d9eadb,transparent 50%),var(--paper);min-height:100vh}
+main{width:min(100% - 28px,850px);margin:0 auto;padding:14px 0 26px}.skip{position:absolute;left:0;top:0;padding:8px;background:white;transform:translateY(-150%);z-index:2}.skip:focus{transform:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}a{color:#45307a} p{margin:0}.crumb{display:inline-block;font-size:.82rem;font-weight:800;white-space:nowrap;text-decoration:none;margin:0 0 10px;letter-spacing:.05em;padding:5px 9px;border-radius:8px;background:#fffdfbdc}.crumb:hover{text-decoration:underline}
+.hero,.work{position:relative;border-radius:24px;background:#faf5ef;border:1px solid #fff;box-shadow:inset 0 2px 3px #fff,inset 0 -3px 5px #b3888036,0 9px 14px #4c326323}.hero{display:grid;grid-template-columns:1fr 148px;align-items:center;padding:15px 13px 15px 22px;background:#ede2fc}.tag{color:#4a3867;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;font-weight:870}h1{font-size:clamp(1.7rem,6.6vw,3rem);line-height:1.02;letter-spacing:-.045em;margin:.25rem 0 .4rem}.lede{color:#4b4260;font-weight:560}.icon{width:100%;height:100px;overflow:visible}
+.work{padding:18px;margin-top:14px}h2{font-size:1.15rem;margin:0 0 6px}.instruction{margin-bottom:12px;color:var(--dim);font-size:.91rem}.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}button,.download{border:1px solid #6d559a;color:#fff;background:#4e367d;border-radius:14px;display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:10px 15px;font:inherit;font-weight:780;text-decoration:none;cursor:pointer;box-shadow:inset 0 2px 2px #ffffff42,inset 0 -3px 2px #2c1a4a70,0 3px 6px #36244a42}button:hover,.download:hover{background:#3c275f}button.weak{background:#ebe4f8;color:#3b2a65;border-color:#a79abd;box-shadow:inset 0 2px 2px #fff,0 3px 5px #36244a15}button.weak:hover{background:#e0d7f3}.status{margin-top:10px;font-weight:620;font-size:.87rem;color:var(--dim);overflow-wrap:anywhere}.status.bad{color:#892c29}.result{margin-top:13px;background:#eef5e7;border:1px solid #ccdbbc;border-radius:18px;padding:13px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:13px}.result[hidden]{display:none}.result img{display:block;max-width:100%;max-height:178px;border-radius:10px;box-shadow:0 3px 9px #51436e28;margin-top:8px}.mark{font-size:.81rem;font-weight:750;color:#325034}.info{margin-top:13px}.info summary{cursor:pointer;color:#48345e;font-weight:750;padding:4px 0}.info p{margin-top:5px;color:var(--dim);font-size:.88rem}.foot{margin:12px 3px 0;font-size:.8rem;color:#514768}
+@media(max-width:480px){.hero{grid-template-columns:1fr 62px;padding:13px 10px 14px 13px}.icon{height:65px}.lede{font-size:.88rem}.work{padding:13px}.result{grid-template-columns:1fr}.result .download{grid-row:1}.row button{min-width:min(100%,110px)}}
+@media(prefers-reduced-motion:no-preference){.download,button{transition:background-color 160ms ease,box-shadow 160ms ease}.result .reveal{animation:in 280ms ease-out both}@keyframes in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<a href="#outil" class="skip">Aller à l’outil</a>
+<main>
+<a class="crumb" href="../">ATELIER 365 / OUTIL 05</a>
+<header class="hero">
+<div><p class="tag">Photo · Vie privée</p><h1>Photo discrète</h1><p class="lede">Une copie JPEG sans la localisation enregistrée par l’appareil.</p></div>
+<svg class="icon" viewBox="0 0 145 110" aria-hidden="true">
+<defs><filter id="s"><feDropShadow dx="1" dy="5" stdDeviation="3" flood-color="#655079" flood-opacity=".28"/></filter></defs>
+<g filter="url(#s)" transform="translate(32 8) rotate(9 50 46)"><rect x="11" y="5" width="79" height="89" rx="12" fill="#efb573" stroke="#fff3df" stroke-width="2"/><rect x="20" y="14" width="60" height="58" rx="7" fill="#ffe5ad"/></g>
+<g filter="url(#s)" transform="translate(6 7) rotate(-12 55 47)"><rect x="14" y="4" width="78" height="90" rx="12" fill="#fffcf4" stroke="#fff" stroke-width="2"/><rect x="22" y="13" width="62" height="58" rx="7" fill="#b4d1bc"/><path d="M22 56l16-9 11 5 13-18 22 22v7q0 8-8 8H30q-8 0-8-8Z" fill="#52785e"/><circle cx="39" cy="28" r="7" fill="#ffdc90"/><path d="M44 82h21" stroke="#8e79b6" stroke-width="4" stroke-linecap="round"/></g>
+<circle cx="112" cy="74" r="16" fill="#504076" stroke="#eddef8" stroke-width="2"/><path id="hero-mark" d="M104 74 L111 68 L119 74 L111 81 Z" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</header>
+<section class="work" id="outil" aria-labelledby="pick-title" tabindex="-1">
+<h2 id="pick-title">Préparer la copie</h2>
+<p class="instruction">Une photo JPEG à la fois, jusqu’à 25 Mo. L’original reste intact.</p>
+<div class="row">
+<button id="pick" type="button">Choisir un JPEG</button>
+<button id="demo" class="weak" type="button">Essayer un exemple</button>
+</div>
+<input id="file" type="file" accept=".jpg,.jpeg,image/jpeg" hidden>
+<p class="status" id="status" role="status" aria-live="polite" aria-atomic="true">Aucune photo sélectionnée.</p>
+<section class="result" id="result" hidden aria-label="Copie prête">
+<div class="reveal"><p class="mark" id="mark">Copie prête</p><img id="preview" alt="Aperçu de la copie JPEG" width="220" height="163"></div>
+<a id="download" class="download" download>Télécharger la copie</a>
+</section>
+<details class="info">
+<summary>Ce qui est enlevé (et ce qui reste)</summary>
+<p>L’outil redessine les pixels dans une nouvelle image JPEG : les données EXIF de la photo d’origine ne sont pas copiées. Rien n’est envoyé ni conservé dans l’outil. Le JPEG est recompressé et ses couleurs peuvent légèrement changer.</p>
+<p>Si on voit une adresse, un visage, un bâtiment ou un repère dans l’image, il reste visible. Ce n’est pas un outil d’anonymisation.</p>
+</details>
+</section>
+<p class="foot">Dans ton navigateur, sans serveur ni compte. Ni HEIC, ni vidéo, ni conversion par lot.</p>
+<noscript><p class="foot">Active JavaScript pour générer ta copie sur cet appareil.</p></noscript>
+</main>
+<script>
+'use strict';
+const el=(id)=>document.getElementById(id),pick=el('pick'),demo=el('demo'),file=el('file'),status=el('status'),result=el('result'),preview=el('preview'),download=el('download'),mark=el('mark');let out=null,busy=false,generation=0;
+const glyph=el('hero-mark'),openShape=[104,74,111,68,119,74,111,81],doneShape=[104,74,109,79,116,71,120,67];
+const pathOf=(n,closed)=>'M'+n[0]+' '+n[1]+' L'+n[2]+' '+n[3]+' L'+n[4]+' '+n[5]+' L'+n[6]+' '+n[7]+(closed?' Z':'');
+function morph(ready){
+ const job=++generation,to=ready?doneShape:openShape;
+ if(!ready||matchMedia('(prefers-reduced-motion: reduce)').matches){glyph.setAttribute('d',pathOf(to,!ready));return}
+ const start=performance.now();
+ function tick(now){if(job!==generation)return;const t=Math.min(1,(now-start)/260),q=1-(1-Math.max(0,t))**3;glyph.setAttribute('d',pathOf(openShape.map((v,i)=>(v+(to[i]-v)*q).toFixed(2)),false));if(t<1)requestAnimationFrame(tick)}
+ requestAnimationFrame(tick);
+}
+const blocked=(message)=>{status.classList.add('bad');status.textContent=message};
+function release(){morph(false);result.hidden=true;download.removeAttribute('href');preview.removeAttribute('src');if(out){URL.revokeObjectURL(out);out=null}}
+pick.addEventListener('click',()=>{if(!busy)file.click()});
+file.addEventListener('change',async()=>{let f=file.files[0];file.value='';if(f)await work(f,f.name)});
+window.addEventListener('pagehide',event=>{if(!event.persisted)release()});
+function blob(c){return new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(new Error('export')),'image/jpeg',0.92))}
+const MAX_BYTES=25000000,MAX_PIXELS=24000000,MAX_SIDE=8192;
+const sof=new Set([0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf]);
+function scan(b){
+ if(b.length<4||b[0]!==255||b[1]!==216)throw new Error('jpeg');
+ let i=2,size=null,privateMeta=false;
+ while(i<b.length){
+  if(b[i++]!==255)throw new Error('jpeg');
+  while(b[i]===255)i++;
+  const m=b[i++];
+  if(m===0xda)return {size,privateMeta};
+  if(m===0xd9||m===0||m===0xd8||i+1>=b.length)throw new Error('jpeg');
+  const n=b[i]*256+b[i+1];if(n<2||i+n>b.length)throw new Error('jpeg');
+  if(sof.has(m)){if(n<8)throw new Error('jpeg');size={h:b[i+3]*256+b[i+4],w:b[i+5]*256+b[i+6]}}
+  if((m>=0xe1&&m<=0xef)||m===0xfe)privateMeta=true;
+  i+=n;
+ }
+ throw new Error('jpeg');
+}
+function cleanEncoderSegments(b){
+ scan(b);const kept=[b.subarray(0,2)];let i=2;
+ while(i<b.length){
+  const start=i++;
+  while(b[i]===255)i++;
+  const m=b[i++];
+  if(m===0xda){kept.push(b.subarray(start));return new Blob(kept,{type:'image/jpeg'})}
+  const n=b[i]*256+b[i+1];
+  if(!((m>=0xe1&&m<=0xef)||m===0xfe))kept.push(b.subarray(start,i+n));
+  i+=n;
+ }
+ throw new Error('verification');
+}
+function canFit(s){return s&&s.w>0&&s.h>0&&s.w*s.h<=MAX_PIXELS&&s.w<=MAX_SIDE&&s.h<=MAX_SIDE}
+async function work(input,name){
+ if(busy)return;
+ release();status.classList.remove('bad');status.textContent='Préparation sur cet appareil…';busy=true;
+ pick.setAttribute('aria-disabled','true');demo.setAttribute('aria-disabled','true');let picture=null;
+ try{
+  if(!input.size)throw new Error('empty');
+  if(input.size>MAX_BYTES)throw new Error('weight');
+  const before=scan(new Uint8Array(await input.arrayBuffer()));if(!canFit(before.size))throw new Error('pixels');
+  picture=await createImageBitmap(input,{imageOrientation:'from-image'});
+  if(!canFit({w:picture.width,h:picture.height}))throw new Error('pixels');
+  const c=document.createElement('canvas');c.width=picture.width;c.height=picture.height;
+  const cx=c.getContext('2d',{alpha:false});if(!cx)throw new Error('export');
+  cx.drawImage(picture,0,0);const encoded=await blob(c);
+  if(encoded.type!=='image/jpeg')throw new Error('verification');
+  const copy=cleanEncoderSegments(new Uint8Array(await encoded.arrayBuffer()));
+  if(copy.type!=='image/jpeg'||scan(new Uint8Array(await copy.arrayBuffer())).privateMeta)throw new Error('verification');
+  const nameRoot=name.replace(/\.jpe?g$/i,'').normalize('NFC').replace(/[^\p{L}\p{N}_-]+/gu,'-').replace(/^-+|-+$/g,'').slice(0,70)||'photo';
+  out=URL.createObjectURL(copy);download.href=out;download.download=nameRoot+'-copie.jpg';
+  preview.src=out;preview.width=Math.min(220,c.width);preview.height=Math.max(1,Math.round(preview.width*c.height/c.width));
+  mark.textContent='Copie vérifiée · '+c.width+' × '+c.height+' px';
+  result.hidden=false;morph(true);status.textContent='Copie prête, sans les données EXIF d’origine.';
+ }catch(e){
+  const errors={jpeg:'Choisis une photo au format JPEG (.jpg ou .jpeg).',empty:'Le fichier est vide.',weight:'Le JPEG dépasse 25 Mo.',pixels:'L’image dépasse 24 mégapixels ou 8 192 pixels de côté.',verification:'La copie n’a pas passé le contrôle. Rien n’a été exporté.',export:'Impossible de créer une copie sur cet appareil.'};
+  blocked(Object.hasOwn(errors,e.message)?errors[e.message]:'Impossible de lire ce JPEG. Essaie avec une autre photo.');
+ }finally{if(picture)picture.close();pick.removeAttribute('aria-disabled');demo.removeAttribute('aria-disabled');busy=false}
+}
+demo.addEventListener('click',async()=>{
+ if(busy)return;
+ try{
+ const c=document.createElement('canvas');c.width=640;c.height=390;
+ const g=c.getContext('2d');g.fillStyle='#efd3a7';g.fillRect(0,0,640,390);
+ g.fillStyle='#fff2bb';g.beginPath();g.arc(462,106,47,0,Math.PI*2);g.fill();
+ g.fillStyle='#7ca7a0';g.beginPath();g.moveTo(0,260);g.lineTo(130,150);g.lineTo(224,209);g.lineTo(372,114);g.lineTo(640,273);g.lineTo(640,390);g.lineTo(0,390);g.fill();
+ g.fillStyle='#604e7d';g.beginPath();g.moveTo(0,310);g.lineTo(200,231);g.lineTo(295,283);g.lineTo(429,216);g.lineTo(640,301);g.lineTo(640,390);g.lineTo(0,390);g.fill();
+ await work(await blob(c),'diorama-exemple.jpg');
+ }catch(e){blocked('L’exemple ne peut pas être généré sur cet appareil.')}
+});
+</script>
+</body>
+</html>
