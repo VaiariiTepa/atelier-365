@@ -1,2 +1,5 @@
-# atelier-365
-Atelier 365 — Des outils gratuits, simples et sans compte.
+# Atelier 365
+
+Des outils web gratuits et sans compte.
+
+[Accéder au catalogue](https://vaiariitepa.github.io/atelier-365/)

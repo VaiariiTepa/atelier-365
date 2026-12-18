@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Menus de placard · Atelier 365</title>
+<meta name="description" content="Coche seulement ce que tu as. Trouve un repas dans tes recettes, sans ingrédient supposé.">
+<style>
+:root{--paper:#fbf2e4;--base:#fff9ef;--jade:#c6ead8;--jade-deep:#78afb2;--jade-ink:#243f39;--clay:#ffc19d;--plum:#292039;--muted:#544866;--rule:#a08f9b;--white:#fffdf9;--shade:#70473337;--curve:cubic-bezier(.22,1,.36,1);--bevel:inset 1px 2px 1px #ffffff9a,inset -1px -3px 0 #9b745322,0 3px 0 #8c695c38,0 11px 20px -13px #5538445b}
+*{box-sizing:border-box}html{scroll-padding-top:12px}body{margin:0;color:var(--plum);font:1rem/1.52 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 85% 10%,#dbeedd 0%,transparent 38%),linear-gradient(155deg,#fbf1e1,#fae9df 82%);min-height:100vh}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #5b427f;outline-offset:3px}[hidden]{display:none!important}p,h1,h2,h3{margin:0}h1,h2,h3{letter-spacing:-.039em;line-height:1.08}a{color:inherit;text-underline-offset:.2em}.frame{width:min(1170px,calc(100% - 2rem));margin:auto}.skip{position:absolute;left:1rem;top:1rem;background:var(--white);z-index:5;padding:.7rem 1rem;border-radius:12px;transform:translateY(-160%)}.skip:focus{transform:none}.top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.8rem 0 .6rem}.brand{display:flex;align-items:center;gap:.55rem;font-size:.87rem;font-weight:850;letter-spacing:.02em}.badge{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:var(--jade);box-shadow:var(--bevel);color:var(--jade-ink);font-size:.84rem}.folio,.caps{color:var(--muted);font-size:.66rem;letter-spacing:.13em;line-height:1.3;font-weight:830;text-transform:uppercase}.folio{text-align:right}.hero{display:grid;grid-template-columns:1fr 240px;gap:1.5rem;align-items:center;background:var(--paper);padding:clamp(1.4rem,3.6vw,3rem);position:relative;isolation:isolate;border-radius:30px 45px 31px 20px;box-shadow:var(--bevel);margin-top:.35rem}.hero:before{content:"";position:absolute;z-index:-1;inset:0 0 0 auto;width:39%;border-radius:0 44px 31px 0;background:linear-gradient(140deg,#e2eed4,#c5ead9);clip-path:polygon(22% 0,100% 0,100% 100%,0 100%)}h1{font-size:clamp(2.8rem,7vw,5.2rem);margin:.2rem 0 .6rem;max-width:18ch;font-weight:860}.hero em{color:var(--jade-ink);font-style:normal}.intro{font-size:clamp(1rem,1.7vw,1.23rem);color:var(--muted);max-width:49ch}.scene{height:170px;width:100%;filter:drop-shadow(2px 7px 7px #305e4a27)}.workbench{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:1.1rem;align-items:start;margin:1.1rem 0}.pantry,.result{padding:1.2rem 1.25rem;border-radius:25px;min-width:0}.pantry{background:var(--white);box-shadow:var(--bevel);border-top:1px solid white}.pantry h2,.result h2{font-size:1.5rem;margin:.18rem 0 .3rem}.instruction,.note{font-size:.9rem;color:var(--muted)}.ingredient-list{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0 .8rem}.ingredient{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.37rem;cursor:pointer;padding:.38rem .68rem;min-height:48px;border:1px solid var(--rule);border-radius:13px;background:#f8efe2;font-weight:760;font-size:.91rem;white-space:normal;transition:background .18s var(--curve),transform .18s var(--curve);max-width:100%;overflow-wrap:anywhere}.ingredient input{accent-color:var(--jade-ink);width:17px;height:17px;margin:0;flex:none}.ingredient:has(input:checked){background:var(--jade);color:var(--jade-ink);border-color:#5a8a74;box-shadow:inset 0 2px 3px #1d69401c}.ingredient:has(input:focus-visible){outline:3px solid #5b427f;outline-offset:3px}.actions{display:flex;align-items:center;gap:.45rem .8rem;flex-wrap:wrap}.primary,.quiet,.manage-btn{min-height:48px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border-radius:13px;padding:.5rem .85rem}.primary{background:var(--clay);border:1px solid #ab735b;box-shadow:var(--bevel);transition:transform .22s var(--curve)}.primary:hover{transform:translateY(-2px)}.primary:active{transform:translateY(2px)}.quiet{border:0;background:transparent;text-decoration:underline;text-underline-offset:.22em;font-size:.84rem;padding:.35rem .2rem}.manage-btn{border:1px solid var(--rule);background:#fbf4ea;font-size:.86rem}.result{position:relative;isolation:isolate;background:#edf2e6;box-shadow:var(--bevel);overflow:hidden;min-height:202px;border:1px solid #b7ccb8}.result-bg{position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);z-index:-1;pointer-events:none}.result-bg path{fill:#bfdec8;opacity:.76}.result[data-state=near] .result-bg path{fill:#ffdfa9}.result[data-state=possible] .result-bg path{fill:#a6d8bd}.result[data-state=none] .result-bg path{fill:#e8d8e8}.flag{display:inline-block;margin:0 0 .35rem;padding:.23rem .65rem;background:var(--white);border:1px solid #aaac9d;border-radius:999px;font-size:.68rem;font-weight:850;text-transform:uppercase;letter-spacing:.08em}.result h3{font-size:clamp(1.6rem,3vw,2.25rem);margin:.45rem 0 .35rem}.line{color:var(--muted);font-size:.92rem;margin:.4rem 0 0}.proof-list{margin:.65rem 0 .25rem;padding:0;display:flex;flex-wrap:wrap;gap:.37rem;list-style:none}.proof-list li{background:var(--white);border:1px solid #a5ab99;border-radius:999px;padding:.12rem .48rem;font-size:.78rem;font-weight:720}.reason{color:var(--plum);font-weight:800}.result details{margin-top:.5rem}.result summary,.manage summary{cursor:pointer;min-height:48px;font-weight:820;padding:.65rem .15rem;width:fit-content}.other-list,.recipe-list{padding:0;list-style:none;margin:.25rem 0 0}.other-list li{border-top:1px solid #97a596;padding:.5rem .1rem}.manage{padding:.35rem 1rem .6rem;background:var(--base);border-radius:18px;box-shadow:var(--bevel);margin:1.1rem 0}.manage[open]{padding:.35rem 1rem 1rem}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin:.6rem 0}.form-grid label{display:block;font-size:.87rem;font-weight:750}.form-grid input,.form-grid textarea{width:100%;min-height:48px;border:1px solid #867585;border-radius:10px;padding:.45rem .6rem;background:var(--white);resize:vertical}.form-grid textarea{min-height:62px}.recipe-list li{display:flex;gap:.35rem .65rem;justify-content:space-between;align-items:center;border-top:1px solid #ceb9b0;padding:.35rem 0;flex-wrap:wrap}.recipe-list li div:first-child{flex:1 1 160px}.row-actions{display:flex;gap:.4rem;flex-wrap:wrap}.privacy{margin:.9rem 0 1.4rem;color:var(--muted);font-size:.83rem}.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}.error{font-weight:760;color:#8c302e;margin:.35rem 0;overflow-wrap:anywhere}.small{font-size:.8rem;color:var(--muted)}.result-title,.reason,.result p,.recipe-list li p{overflow-wrap:anywhere}
+@media(max-width:780px){.hero{grid-template-columns:1fr 138px;gap:.65rem}.scene{height:115px}.workbench{gap:.8rem}.pantry,.result{padding:.9rem .9rem}.intro{font-size:1rem}.ingredient{padding:.4rem .55rem}}
+@media(max-width:610px){.frame{width:calc(100% - 1.35rem)}.top{padding:.5rem 0 .35rem}.brand{font-size:.79rem}.badge{width:29px;height:29px}.folio{font-size:.59rem}.hero{grid-template-columns:minmax(0,1fr) 75px;gap:.25rem;padding:.75rem .85rem;border-radius:20px 28px 18px 15px;margin-top:.25rem;align-items:start}.hero:before{width:32%;border-radius:0 28px 18px 0}.hero h1{font-size:clamp(1.9rem,8.4vw,2.8rem);margin:.12rem 0 .32rem;max-width:14ch}.hero .intro{font-size:.84rem}.hero .caps{font-size:.57rem}.scene{height:75px;align-self:center}.workbench{grid-template-columns:1fr;margin:.65rem 0 .75rem;gap:.75rem}.pantry h2,.result h2{font-size:1.24rem}.instruction{font-size:.84rem;line-height:1.38}.ingredient-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;margin:.55rem 0 .48rem}.ingredient{justify-content:flex-start;font-size:.83rem;padding:.25rem .4rem;gap:.32rem}.actions{gap:.1rem .5rem}.primary{font-size:.89rem;padding:.45rem .58rem}.quiet{font-size:.77rem}.result{min-height:153px}.form-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top frame"><div class="brand"><span class="badge" aria-hidden="true">365</span> Atelier des petits outils</div><p class="folio">01 · Cuisine</p></header>
+<main class="frame" id="contenu">
+<section class="hero" aria-labelledby="titre">
+<div><p class="caps">Un repas avec ce que tu as</p><h1 id="titre">Menus de <em>placard</em></h1><p class="intro">Coche tes ingrédients. On compare tes recettes sans rien supposer.</p></div>
+<svg class="scene" viewBox="0 0 240 172" aria-hidden="true" focusable="false">
+<path d="M25 102 189 96 215 131 52 146z" fill="#5a8c77" opacity=".27"/>
+<path d="M26 96 187 85 211 124 49 136z" fill="#77aa96"/><path d="M20 82 184 73 209 112 46 124z" fill="#fff1c2"/><path d="m46 124 163-12v12L49 136z" fill="#db936f"/>
+<path d="M64 77q8 57 64 57t65-57" fill="#b96751" opacity=".27"/>
+<path d="M57 71q9 52 62 52t63-52" fill="#d98f74"/><path d="M57 71q9 49 62 49t63-49" fill="#f4ad8b"/><ellipse cx="119" cy="70" rx="62" ry="21" fill="#fff8ee" stroke="#ca8d7d" stroke-width="2"/><ellipse cx="119" cy="73" rx="51" ry="12" fill="#fdcf9d"/>
+<path d="M94 70q-4-13 9-19 14-8 27 5 17 14-2 21-28 7-34-7z" fill="#fffaf1"/><ellipse cx="117" cy="66" rx="10" ry="7" fill="#e89448"/><path d="m153 43 32-23m-26 29 37-18" stroke="#56836d" stroke-width="5" stroke-linecap="round"/>
+<path d="M24 53q-8-14 6-21 12-4 16 2-2 15-22 19zM213 73q-16-5-11-19 17-4 20 11z" fill="#85b499"/>
+</svg>
+</section>
+<div class="workbench">
+<section class="pantry" aria-labelledby="pantry-title">
+<p class="caps">01 · Tes ingrédients</p><h2 id="pantry-title">Qu’est-ce que tu as ?</h2><p class="instruction">Pas d’ingrédient supposé, pas même le sel ou l’huile.</p>
+<form id="pantry-form">
+<div id="ingredient-list" class="ingredient-list" role="group" aria-label="Ingrédients disponibles"></div>
+<div class="actions"><button id="find" class="primary" type="submit">Trouver mon repas <span aria-hidden="true">→</span></button><button id="demo" class="quiet" type="button">Essayer riz + œufs</button><button id="clear" class="quiet" type="button" hidden>Tout décocher</button></div>
+</form>
+</section>
+<section class="result" id="result" aria-labelledby="result-heading" data-state="idle">
+<svg class="result-bg" viewBox="0 0 500 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path id="result-path" d="M235 0 C308 38 390 48 500 14 L500 200 L68 200 C132 159 153 63 235 0 Z"><animate id="result-morph" attributeName="d" begin="indefinite" dur=".44s" fill="remove" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/></path></svg>
+<p class="caps">02 · Ton repas</p><h2 id="result-heading">Qu’est-ce qu’on mange ?</h2>
+<div id="result-body"><p class="line">Dès que tu as coché un ingrédient, je regarde quelles recettes correspondent.</p></div>
+</section>
+</div>
+<details class="manage" id="manage">
+<summary>Voir ou modifier mes recettes</summary>
+<p class="note">Trois recettes d’exemple sont fournies. Ajoute les tiennes ou adapte-les. Indique chaque ingrédient, même le sel ou l’huile si la recette en exige.</p>
+<form id="recipe-form" novalidate>
+<div class="form-grid"><label>Nom de la recette<input id="recipe-title" maxlength="80" required autocomplete="off" placeholder="Ex. Soupe de patate douce"></label><label>Ingrédients indispensables<textarea id="recipe-items" maxlength="460" required placeholder="Un ingrédient par ligne ou séparé par une virgule"></textarea></label></div>
+<p id="recipe-error" class="error" role="alert" hidden></p>
+<div class="actions"><button id="save-recipe" class="manage-btn" type="submit">Ajouter la recette</button><button id="cancel-edit" class="quiet" type="button" hidden>Annuler la modification</button></div>
+</form>
+<ul id="recipe-list" class="recipe-list" aria-label="Recettes enregistrées"></ul>
+</details>
+<noscript><p>Active JavaScript pour comparer ou conserver tes recettes. Aucun accès internet n’est nécessaire.</p></noscript>
+<p class="privacy" id="privacy">Les recettes restent dans ce navigateur. Aucun compte, aucun envoi, aucun service externe.</p>
+<div id="announcement" class="sr" role="status" aria-live="polite" aria-atomic="true"></div>
+</main>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const KEY = 'atelier-365-menus-v1';
+  const starter = [
+    {id:'riz-oeufs',title:'Riz aux œufs',items:['Riz','Œufs']},
+    {id:'riz-tomate',title:'Riz tomate',items:['Riz','Tomate']},
+    {id:'patate-pois-citron',title:'Patate douce, pois chiches et citron',items:['Patate douce','Pois chiches','Citron']}
+  ];
+  const clean = s => s.trim().replace(/\s+/g,' ');
+  const norm = s => clean(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[’ʻʼ]/g,"'");
+  const collator = new Intl.Collator('fr',{sensitivity:'base',numeric:true});
+  const create = (tag,value,cls) => { const node=document.createElement(tag); if(value!==undefined) node.textContent=value; if(cls) node.className=cls; return node; };
+  let canSave = true;
+  let recipes = starter.map(r=>({...r,items:[...r.items]})), chosen = new Set(), editing = '', deleting = '', hasSearched = false, previousShape = '';
+  const validRecipe = r => r && typeof r.id==='string' && /^[a-z0-9-]{1,75}$/.test(r.id) && typeof r.title==='string' && clean(r.title).length>0 && r.title.length<=80 && Array.isArray(r.items) && r.items.length>0 && r.items.length<=30 && r.items.every(s=>typeof s==='string' && clean(s).length>0 && s.length<=45);
+  try{
+    const raw=localStorage.getItem(KEY);
+    if(raw && raw.length < 130000){
+      const state=JSON.parse(raw);
+      if(state?.schema===1 && Array.isArray(state.recipes) && state.recipes.length<=60 && state.recipes.every(validRecipe) && new Set(state.recipes.map(r=>r.id)).size===state.recipes.length){
+        recipes=state.recipes;
+        chosen=new Set((Array.isArray(state.checked)?state.checked:[]).filter(s=>typeof s==='string'&&s.length<=45));
+      }
+    }
+  } catch { canSave=false; }
+  const privacy = () => { $('privacy').textContent=canSave?'Les recettes restent dans ce navigateur. Aucun compte, aucun envoi, aucun service externe.':'Ce navigateur bloque l’enregistrement : tes changements restent dans cette page jusqu’à sa fermeture. Aucun envoi.'; };
+  const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({schema:1,recipes,checked:[...chosen]}));canSave=true;}catch{canSave=false;}privacy();};
+  const announce = s => {$('announcement').textContent=s;};
+  const example = ()=>recipes.find(r=>norm(r.title)===norm(starter[0].title)&&r.items.length===2&&r.items.some(i=>norm(i)==='riz')&&r.items.some(i=>norm(i)==='oeufs'));
+  const ingredients = ()=>{const map=new Map();for(const r of recipes) for(const item of r.items) if(!map.has(norm(item))) map.set(norm(item),item); return [...map].sort((a,b)=>collator.compare(a[1],b[1]));};
+  function drawPantry(){
+    const list=$('ingredient-list'), possible=ingredients(), keys=new Set(possible.map(([k])=>k));
+    chosen = new Set([...chosen].filter(key=>keys.has(key)));
+    list.replaceChildren();
+    if(!possible.length) list.append(create('p','Ajoute une recette pour faire apparaître ses ingrédients.','note'));
+    for(const [value,name] of possible){
+      const label=create('label',undefined,'ingredient');
+      const input=document.createElement('input');input.type='checkbox';input.value=value;input.checked=chosen.has(value);
+      input.addEventListener('change',()=>{if(input.checked)chosen.add(value);else chosen.delete(value); $('clear').hidden=!chosen.size; save(); if(hasSearched) showIdle('Tes ingrédients ont changé. Relance la recherche pour actualiser le résultat.');});
+      label.append(input,create('span',name));list.append(label);
+    }
+    $('clear').hidden=!chosen.size;
+    $('demo').hidden=!example();
+  }
+  const shapes={
+    idle:'M235 0 C308 38 390 48 500 14 L500 200 L68 200 C132 159 153 63 235 0 Z',
+    possible:'M176 0 C299 32 398 15 500 45 L500 200 L12 200 C64 129 138 118 176 0 Z',
+    near:'M273 0 C360 72 420 15 500 34 L500 200 L121 200 C183 145 115 108 273 0 Z',
+    none:'M229 0 C309 55 431 35 500 0 L500 200 L157 200 C159 123 37 71 229 0 Z'
+  };
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  function setState(state){
+    $('result').dataset.state=state;
+    const path=$('result-path'), anim=$('result-morph'), next=shapes[state], prev=previousShape||shapes.idle;
+    path.setAttribute('d',next);
+    if(typeof anim.endElement==='function'){try{anim.endElement();}catch{}}
+    if(!reduce.matches && prev!==next && typeof anim.beginElement==='function'){
+      anim.setAttribute('from',prev);anim.setAttribute('to',next);anim.beginElement();
+    }else if(reduce.matches){
+      anim.setAttribute('from',next);anim.setAttribute('to',next);
+    }
+    previousShape=next;
+  }
+  reduce.addEventListener?.('change',()=>setState($('result').dataset.state));
+  function showIdle(message) {setState('idle');$('result-body').replaceChildren(create('p',message,'line'));}
+  const buttons = (text,fn)=>{const b=create('button',text,'manage-btn');b.type='button';b.addEventListener('click',fn);return b;};
+  function drawRecipes(focusId){
+    const list=$('recipe-list');list.replaceChildren();
+    if(!recipes.length) list.append(create('li','Aucune recette. Ajoute-en une via le formulaire.'));
+    recipes.forEach(r=>{
+      const li=create('li'), label=create('div'), actions=create('div',undefined,'row-actions');
+      label.append(create('strong',r.title),create('p',r.items.join(' · '),'small'));
+      const edit=buttons('Modifier',()=>editRecipe(r));edit.setAttribute('aria-label','Modifier '+r.title);edit.dataset.recipe=r.id;
+      if(deleting===r.id){
+        const confirm=buttons('Confirmer',()=>{recipes=recipes.filter(x=>x.id!==r.id);deleting='';if(editing===r.id)clearEditor();afterChange();$('recipe-title').focus();announce('Recette supprimée : '+r.title+'.');});
+        const no=buttons('Garder',()=>{deleting='';drawRecipes(r.id);});
+        confirm.setAttribute('aria-label','Confirmer la suppression de '+r.title);
+        li.append(label,create('p','Supprimer cette recette de ce navigateur ?','small'),actions);actions.append(confirm,no);
+      }else{
+        const del=buttons('Supprimer',()=>{deleting=r.id;drawRecipes();$('recipe-list').querySelector('[data-confirm]')?.focus();});del.setAttribute('aria-label','Supprimer '+r.title);actions.append(edit,del);li.append(label,actions);
+      }
+      if(deleting===r.id) actions.firstChild.dataset.confirm='yes';
+      list.append(li);
+    });
+    if(focusId) [...list.querySelectorAll('[data-recipe]')].find(b=>b.dataset.recipe===focusId)?.focus();
+  }
+  function error(message){$('recipe-error').textContent=message;$('recipe-error').hidden=!message;}
+  function editRecipe(r){
+    deleting=''; editing=r.id;error('');$('recipe-title').value=r.title;$('recipe-items').value=r.items.join('\n');$('save-recipe').textContent='Enregistrer';$('cancel-edit').hidden=false;$('recipe-title').focus();drawRecipes();
+  }
+  function clearEditor(){editing='';$('recipe-form').reset();error('');$('save-recipe').textContent='Ajouter la recette';$('cancel-edit').hidden=true;}
+  function afterChange(){drawPantry();drawRecipes();save();if(hasSearched)showIdle('Tes recettes ont changé. Relance la recherche pour actualiser le résultat.');}
+  $('cancel-edit').addEventListener('click',()=>{const id=editing;clearEditor();drawRecipes(id);});
+  $('recipe-form').addEventListener('submit',e=>{
+    e.preventDefault();error('');const title=clean($('recipe-title').value);
+    const items=[...new Map($('recipe-items').value.split(/[\n,;]+/).map(clean).filter(Boolean).map(item=>[norm(item),item])).values()];
+    if(!title||title.length>80){error('Indique un nom de recette (80 caractères maximum).');$('recipe-title').focus();return;}
+    if(!items.length||items.length>30||items.some(s=>s.length>45)){error('Saisis 1 à 30 ingrédients, de 45 caractères maximum chacun.');$('recipe-items').focus();return;}
+    if(recipes.some(r=>r.id!==editing&&norm(r.title)===norm(title))){error('Une recette porte déjà ce nom. Donne-lui un autre nom ou modifie l’existante.');$('recipe-title').focus();return;}
+    if(!editing && recipes.length>=60){error('La limite locale est de 60 recettes. Supprime une recette pour ajouter la suivante.');return;}
+    const id=editing||'perso-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8);
+    const wasEditing=Boolean(editing);
+    if(editing) recipes=recipes.map(r=>r.id===id?{id,title,items}:r);else recipes.push({id,title,items});
+    clearEditor();afterChange();announce('Recette '+(wasEditing?'mise à jour : ':'ajoutée : ')+title+'.');
+  });
+  function foodResult({scroll=false}={}){
+    const body=$('result-body');hasSearched=true;body.replaceChildren();
+    if(!recipes.length){showIdle('Ajoute une recette avant de lancer une recherche.');announce('Aucune recette enregistrée.');return;}
+    if(!chosen.size){showIdle('Coche au moins un ingrédient, puis relance la recherche.');announce('Aucun ingrédient coché.');$('ingredient-list').querySelector('input')?.focus();return;}
+    const ranked=recipes.map((r,index)=>({...r,index,missing:r.items.filter(item=>!chosen.has(norm(item)))})).sort((a,b)=>a.missing.length-b.missing.length||(a.missing.length===0?b.items.length-a.items.length:0)||a.index-b.index);
+    const recommendation=ranked[0], count=ranked.filter(r=>r.missing.length===0).length;
+    let a11y='';
+    if(recommendation.missing.length>1){
+      setState('none');body.append(create('p','Aucun repas complet','flag'),create('p','Il manque au moins deux ingrédients pour chacune de tes recettes.','reason'));a11y='Aucun repas complet.';
+    }else{
+      const near=recommendation.missing.length===1;setState(near?'near':'possible');
+      body.append(create('p',near?'Pas encore réalisable':'Tu peux préparer','flag'),create('h3',recommendation.title,'result-title'));
+      if(near) body.append(create('p','Manque : '+recommendation.missing[0]+'.','reason'));
+      else{
+        const used=create('ul',undefined,'proof-list');used.setAttribute('aria-label','Ingrédients cochés nécessaires');
+        recommendation.items.forEach(item=>used.append(create('li',item)));body.append(used);
+      }
+      a11y=near?'Aucun repas complet. '+recommendation.title+' : il manque '+recommendation.missing[0]+'.':recommendation.title+' possible avec '+recommendation.items.join(' et ')+'.';
+    }
+    const others=ranked.slice(recommendation.missing.length>1?0:1);
+    if(others.length){
+      const more=create('details'), summary=create('summary','Voir les autres recettes ('+others.length+')'), list=create('ul',undefined,'other-list');
+      for(const r of others){const li=create('li');li.append(create('strong',r.title),create('p',r.missing.length?'Manque : '+r.missing.join(', ')+'.':'Possible avec : '+r.items.join(', ')+'.','small'));list.append(li);}
+      more.append(summary,list);body.append(more);
+    }
+    announce(a11y+(count>1?' '+count+' repas complets en tout.':''));
+    if(scroll && matchMedia('(max-width: 610px)').matches && $('result').getBoundingClientRect().top>innerHeight-100) $('result').scrollIntoView({block:'start',behavior:reduce.matches?'auto':'smooth'});
+  }
+  $('pantry-form').addEventListener('submit',e=>{e.preventDefault();foodResult({scroll:true});});
+  $('clear').addEventListener('click',()=>{chosen.clear();drawPantry();save();showIdle('Coche les ingrédients à comparer dans tes recettes.');announce('Tous les ingrédients ont été décochés.');$('ingredient-list').querySelector('input')?.focus();});
+  $('demo').addEventListener('click',()=>{if(!example())return;chosen=new Set(['riz','oeufs']);drawPantry();drawRecipes();save();foodResult({scroll:true});});
+  privacy();drawPantry();drawRecipes();showIdle(chosen.size?'Ta sélection est restée cochée. Lance la recherche pour voir le résultat.':'Coche les ingrédients à comparer dans tes recettes.');
+})();
+</script>
+</body>
+</html>
