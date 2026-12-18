@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Cartes de récitation · Atelier 365</title>
+<meta name="description" content="Retourne une carte après avoir répondu de mémoire. Rejoue seulement celles à revoir, sans compte.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#ede4fc;--paper:#fff9ed;--paper-2:#f6eadb;--ink:#2c2340;--muted:#5e516b;--line:#a991b6;--purple:#5a367a;--primary:#5f387e;--on:#fffdf7;--well:#25123c;--shadow:#61487329;--base:#d7add0;--peach:#f6ba99;--leaf:#ced4a8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#251c32;--paper:#342942;--paper-2:#41324e;--ink:#fff3e5;--muted:#e1c9e4;--line:#ae8ab8;--purple:#eacdf3;--primary:#eac5f3;--on:#291b3b;--well:#111016;--shadow:#0c051c89;--base:#53435f;--peach:#dd9b86;--leaf:#a1ab72}}
+body{margin:0;font:1rem/1.47 system-ui,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 16% 8%,var(--paper-2),transparent 58%),var(--bg);min-height:100svh}
+main{max-width:760px;margin:auto;padding:20px 16px 32px}
+a{color:var(--purple)}
+.kicker{color:var(--purple);font-size:.74rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:6px 0}
+.skip{position:absolute;left:12px;top:-100px;background:var(--paper);padding:12px}
+.skip:focus{top:12px;z-index:2}
+header{margin:0 0 20px}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.034em;line-height:1.04}
+h1{font-size:clamp(2.4rem,8vw,4.25rem);margin-bottom:8px}
+h2{font-size:clamp(1.65rem,5vw,2.7rem);margin-bottom:13px}
+p{margin-bottom:12px}
+.hint,footer{color:var(--muted);font-size:.91rem}
+.stage{isolation:isolate;position:relative;border:1px solid var(--line);border-radius:25px;padding:23px 18px 18px;background:linear-gradient(139deg,var(--paper),var(--paper-2));box-shadow:0 4px var(--base),0 13px 24px var(--shadow);overflow:hidden}
+.soft{position:absolute;width:130px;aspect-ratio:1;right:-22px;top:-38px;z-index:-1;pointer-events:none;filter:drop-shadow(3px 6px 0 var(--shadow));opacity:.66}
+.meta{display:flex;align-items:center;gap:7px;color:var(--purple);font-size:.86rem;font-weight:750;margin-bottom:13px}
+.pip{width:10px;height:10px;border-radius:100%;background:var(--purple)}
+.lead{max-width:36ch}
+button,summary{touch-action:manipulation}
+button{font:inherit;font-weight:750;border-radius:15px;cursor:pointer;min-height:48px;padding:8px 14px;color:var(--ink);border:1px solid var(--line);background:var(--paper)}
+button.main{color:var(--on);background:var(--primary);border-color:transparent;box-shadow:0 3px var(--well);width:100%}
+button.main:active{box-shadow:none;transform:translateY(2px)}
+button.secondary{background:transparent;padding-inline:12px}
+button.destructive{background:transparent;font-weight:650}
+button:hover,summary:hover{filter:brightness(.96)}
+:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
+[hidden]{display:none!important}
+.actions{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-top:13px}
+.actions>button{flex:1 0 115px}
+.card-question{overflow-wrap:anywhere;white-space:pre-wrap;max-width:28ch}
+.card-answer{overflow-wrap:anywhere;white-space:pre-wrap;margin:0;padding:12px 14px;background:var(--paper);border-left:3px solid var(--purple);border-radius:10px;max-width:65ch}
+.asked{font:700 1rem/1.35 system-ui;margin:0 0 10px}
+[tabindex="-1"]:focus{outline:none}
+details{margin-top:22px;border:1px solid var(--line);border-radius:21px;background:var(--paper);padding:0 15px}
+summary{cursor:pointer;font-weight:800;min-height:48px;line-height:1.25;padding:14px 3px}
+details>div{padding:0 3px 15px}
+form{display:grid;gap:9px}
+label{font-size:.91rem;font-weight:750}
+textarea{width:100%;resize:vertical;min-height:56px;font:inherit;color:var(--ink);background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:9px}
+.editor-buttons{display:flex;gap:8px;flex-wrap:wrap}
+.editor-buttons .main{width:auto}
+#message{font-weight:700;min-height:0;margin:6px 0 0}
+#decks{padding:0;list-style:none;margin:12px 0}
+#decks li{border-top:1px solid var(--line);padding:8px 0;display:flex;gap:8px;align-items:center}
+#decks li div{flex:1;overflow-wrap:anywhere;white-space:pre-wrap}
+#decks li small{display:block;color:var(--muted)}
+#decks button{padding-inline:8px}
+footer{margin-top:15px}
+@media(min-width:620px){main{padding:38px 26px 38px}.stage{padding:27px 28px 24px}.soft{width:174px;right:-15px;top:-47px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}button.main:active{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller aux cartes</a>
+<main id="contenu">
+<header><p class="kicker">Atelier 365 · 03 · Apprendre</p><h1>Cartes de récitation</h1><p class="hint">Réponds de mémoire avant de retourner la carte.</p></header>
+<section class="stage" aria-label="Atelier de récitation">
+<svg class="soft" viewBox="0 0 120 120" aria-hidden="true"><path id="silhouette" fill="var(--peach)" d="M 20 20 L 32 9 L 65 9 L 95 16 L 109 31 L 109 72 L 101 96 L 82 109 L 45 112 L 19 97 L 10 76 L 9 44 Z"/></svg>
+<div id="view">
+<div class="meta"><span class="pip"></span> 3 cartes d’exemple</div>
+<h2>Un premier tour ?</h2><p class="lead">Lis la question et dis ta réponse. À la fin, rejoue seulement les cartes à revoir.</p>
+<button type="button" class="main" data-do="demo">Essayer les cartes</button>
+</div>
+</section>
+<details id="editor">
+<summary>Mes cartes</summary>
+<div>
+<p class="hint">Une question et une réponse par carte. Elles restent dans ce navigateur, sans synchronisation.</p>
+<ul id="decks"></ul>
+<form id="form">
+<label for="question">Question</label><textarea id="question" maxlength="190" rows="2" required></textarea>
+<label for="answer">Réponse</label><textarea id="answer" maxlength="450" rows="2" required></textarea>
+<div class="editor-buttons">
+<button class="main" id="save" type="submit">Ajouter la carte</button>
+<button class="secondary" id="cancel" type="button" hidden>Annuler</button>
+</div>
+</form>
+<p id="message" role="status"></p>
+</div></details>
+<footer><p id="storage-note">Gratuit et sans compte. Rien n’est envoyé.</p></footer>
+<noscript><p>Active JavaScript pour retourner les cartes. L’outil ne charge aucune dépendance externe.</p></noscript>
+</main>
+<script>
+(()=>{'use strict';
+const q=s=>document.querySelector(s), view=q('#view'), editor=q('#editor'), decks=q('#decks'), form=q('#form'), msg=q('#message'), question=q('#question'), answer=q('#answer');
+const KEY='atelier365.v1.recitation.cartes', demo=[
+ {front:'Quelle planète est surnommée la planète rouge ?',back:'Mars.'},
+ {front:'Combien de côtés a un hexagone ?',back:'Six côtés.'},
+ {front:'Quelle est la capitale du Japon ?',back:'Tokyo.'}
+];
+let volatile=false, mine=[], editing=-1, round=null;
+try{const raw=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(raw))mine=raw.filter(c=>c&&typeof c.front==='string'&&c.front.trim()&&typeof c.back==='string'&&c.back.trim()).slice(0,100).map(c=>({front:c.front.slice(0,190),back:c.back.slice(0,450)}));}catch(e){volatile=true;}
+function persist(){
+ try{localStorage.setItem(KEY,JSON.stringify(mine));}
+ catch{volatile=true;}
+ storageInfo();
+}
+function storageInfo(){q('#storage-note').textContent=volatile?'Enregistrement local indisponible : les cartes ajoutées peuvent disparaître en fermant cet onglet. Rien n’est envoyé.':'Gratuit et sans compte. Rien n’est envoyé.';}
+const shapes=[
+ [[20,20],[32,9],[65,9],[95,16],[109,31],[109,72],[101,96],[82,109],[45,112],[19,97],[10,76],[9,44]],
+ [[28,19],[47,6],[74,8],[99,23],[112,43],[113,70],[101,91],[81,106],[48,111],[22,96],[9,74],[10,44]],
+ [[31,22],[53,7],[70,8],[86,14],[108,31],[112,59],[106,84],[91,103],[59,109],[37,102],[14,85],[7,54]]
+];let points=shapes[0], anim=0;
+function shape(i){
+ const el=q('#silhouette'), dest=shapes[i], from=points;cancelAnimationFrame(anim);
+ const path=p=>'M '+p.map(c=>c.join(' ')).join(' L ')+' Z';
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){points=dest;el.setAttribute('d',path(points));return}
+ let start;function tick(t){start??=t;const a=Math.min(1,(t-start)/290),e=1-(1-a)**3;points=from.map((p,j)=>p.map((v,k)=>v+(dest[j][k]-v)*e));el.setAttribute('d',path(points));if(a<1)anim=requestAnimationFrame(tick)}anim=requestAnimationFrame(tick);
+}
+function elem(tag,text,classes){const a=document.createElement(tag);if(text)a.textContent=text;if(classes)a.className=classes;return a}
+function btn(label,action,style='secondary'){const b=elem('button',label,style);b.type='button';b.dataset.do=action;return b}
+function meta(text){const m=elem('div','', 'meta');m.append(elem('span','','pip'),document.createTextNode(text));return m}
+function title(text,classes=''){const h=elem('h2',text,classes);h.tabIndex=-1;return h}
+function focus(h){h.focus({preventScroll:true});const r=h.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)h.scrollIntoView({block:'nearest',behavior:'instant'})}
+function controls(...buttons){const d=elem('div','','actions');d.append(...buttons);return d}
+function render(focusTitle=false){
+ let h;
+ if(!round){
+  h=title(mine.length?'Prêt à te tester ?':'Un premier tour ?');
+  const n=mine.length?mine.length+' carte'+(mine.length===1?' personnelle':'s personnelles'):'3 cartes d’exemple';
+  view.replaceChildren(meta(n),h,elem('p','Lis la question et dis ta réponse. À la fin, rejoue seulement les cartes à revoir.','lead'),btn(mine.length?'Réviser mes cartes':'Essayer les cartes',mine.length?'mine':'demo','main'));
+  if(mine.length)view.append(controls(btn('Essayer les cartes d’exemple','demo')));
+  shape(0);
+ } else if(round.index===round.cards.length){
+  h=title(round.missed.length?'Tour terminé':'Aucune carte à revoir');
+  const left=round.missed.length;
+  const s=round.good+' sue'+(round.good===1?'':'s')+' · '+left+' à revoir';
+  view.replaceChildren(meta(round.label),h,elem('p',s,'lead'));
+  if(left)view.append(btn(left===1?'Rejouer la carte à revoir':'Rejouer les '+left+' cartes à revoir','retry','main'));
+  else view.append(btn('Refaire le tour','restart','main'));
+  view.append(controls(btn('Retour aux cartes','home')));shape(2);
+ } else {
+  const card=round.cards[round.index];
+  h=title(round.flipped?'La réponse':card.front, 'card-question');
+  view.replaceChildren(meta('Carte '+(round.index+1)+' sur '+round.cards.length),h);
+  if(round.flipped){
+   const a=elem('p',card.back,'card-answer');a.id='revealed';
+   h.setAttribute('aria-describedby','revealed');
+   view.append(elem('p',card.front,'asked card-question'),a,controls(btn('À revoir','again'),btn('Je le savais','known','main')));
+  }else{
+   view.append(elem('p','Dis ta réponse, puis retourne la carte.','hint'),btn('Voir la réponse','flip','main'));
+  }
+  shape(round.flipped?1:0);
+ }
+ if(focusTitle)focus(h);
+}
+function begin(cards,label,origin=cards){if(!cards.length)return;round={cards:cards.map(c=>({...c})),label,index:0,good:0,missed:[],flipped:false,origin};render(true)}
+view.addEventListener('click',e=>{
+ const b=e.target.closest('[data-do]');if(!b)return;
+ const a=b.dataset.do;
+ if(a==='demo'||a==='mine'){begin(a==='demo'?demo:mine,a==='demo'?'Cartes d’exemple':'Mes cartes');return}
+ if(a==='home'){round=null;render(true);return}
+ if(!round)return;
+ if(a==='retry'){begin(round.missed,'Cartes à revoir',round.origin);return}
+ if(a==='restart'){begin(round.origin,round.origin===demo?'Cartes d’exemple':'Mes cartes');return}
+ if(!round.flipped&&a==='flip'){round.flipped=true;render(true);return}
+ if(round.flipped&&['again','known'].includes(a)){
+   if(a==='again')round.missed.push(round.cards[round.index]);else round.good++;
+   round.index++;round.flipped=false;render(true)
+ }
+});
+function resetForm(){editing=-1;form.reset();q('#save').textContent='Ajouter la carte';q('#cancel').hidden=true;}
+q('#cancel').addEventListener('click',()=>{resetForm();question.focus();msg.textContent='Modification annulée.'});
+function renderEditor(){
+ decks.replaceChildren();
+ mine.forEach((c,i)=>{
+  const row=elem('li'), content=elem('div',c.front), edit=btn('Modifier','edit'),del=btn('Retirer','delete','destructive');
+  content.append(elem('small',c.back));edit.dataset.index=i;del.dataset.index=i;
+  edit.setAttribute('aria-label','Modifier la carte '+(i+1));del.setAttribute('aria-label','Retirer la carte '+(i+1));
+  row.append(content,edit,del);decks.append(row)
+ });
+}
+decks.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-index]');if(!b)return;
+ const i=Number(b.dataset.index),c=mine[i];if(!c)return;
+ if(b.dataset.do==='edit'){
+  editing=i;question.value=c.front;answer.value=c.back;q('#save').textContent='Enregistrer la carte';q('#cancel').hidden=false;question.focus();msg.textContent='Carte '+(i+1)+' en cours de modification.';
+ }else{
+  const keep=c,oldIndex=i;
+  mine.splice(i,1);resetForm();persist();renderEditor();if(!round)render();question.focus();
+  msg.textContent='Carte retirée. ';
+  const undo=btn('Annuler le retrait','undo');msg.append(undo);
+  undo.addEventListener('click',()=>{if(mine.length>=100)return;mine.splice(oldIndex,0,keep);persist();renderEditor();if(!round)render();msg.textContent='Carte restaurée.';question.focus()},{once:true});
+ }
+});
+form.addEventListener('submit',e=>{
+ e.preventDefault();const front=question.value.trim(),back=answer.value.trim();if(!front||!back){msg.textContent='Écris une question et une réponse.';(!front?question:answer).focus();return;}
+ if(editing===-1 && mine.length>=100){msg.textContent='Tu as atteint la limite de 100 cartes.';return;}
+ if(mine.some((c,i)=>i!==editing&&c.front===front&&c.back===back)){msg.textContent='Cette carte existe déjà.';question.focus();return;}
+ const update=editing>=0;
+ if(update)mine[editing]={front,back};else mine.push({front,back});
+ resetForm();persist();renderEditor();if(!round)render();msg.textContent=(update?'Carte modifiée.':'Carte ajoutée.')+(volatile?' Non enregistrée durablement.':'');question.focus();
+});
+storageInfo();renderEditor();render();
+})();
+</script>
+</body></html>

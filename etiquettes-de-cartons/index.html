@@ -1,0 +1,98 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Prépare des étiquettes A4 pour tes cartons : pièce, numéro, contenu et priorités. Gratuit, sans compte et sans envoi de données."><meta name="theme-color" content="#fbf4e6"><title>Étiquettes de cartons · Atelier 365</title>
+<style>
+:root{color-scheme:light;--ink:#27362d;--muted:#4b584d;--paper:#fbf4e6;--white:#fffdf7;--forest:#254d39;--gold:#f2cd7e;--line:#d1c4ab;--s:#b4a589;font-family:system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}a{color:#254d39}button,input,select{font:inherit}button,select{cursor:pointer}button,input,select{min-height:48px}button{background:var(--white);border:1px solid var(--line);color:var(--ink);font-weight:700;border-radius:14px;padding:.65rem .95rem}button:not(:disabled):active{transform:translateY(2px)}button:disabled{opacity:.56;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #72382d;outline-offset:3px}
+.site{max-width:1000px;margin:auto;padding:0 clamp(14px,4vw,40px) 35px}.mast{display:flex;align-items:center;gap:.8rem;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:11px 0;font-size:.82rem;font-weight:800;letter-spacing:.07em}.mast a{text-decoration-thickness:1px;text-underline-offset:.22em}.jump{position:absolute;top:-100px}.jump:focus{top:4px;background:#fff;padding:12px;z-index:3}.hero{display:grid;grid-template-columns:1fr 154px;gap:12px;align-items:center;padding:21px 0 17px}.hero h1{font-family:Georgia,serif;font-size:clamp(2.05rem,5vw,3.7rem);font-weight:700;line-height:.98;letter-spacing:-.035em;margin:0 0 .55rem}.hero p{color:var(--muted);margin:0;max-width:46ch;line-height:1.4}.hero svg{display:block;width:100%;height:auto}.work{display:grid;grid-template-columns:minmax(260px,1fr) minmax(270px,1fr);align-items:start;gap:23px}.card{background:var(--white);border:1px solid var(--line);border-radius:20px;box-shadow:0 5px 0 #d9cbb4;padding:clamp(12px,3vw,23px)}h2{font-family:Georgia,serif;margin:0 0 .6rem;font-size:1.48rem}label{font-weight:750}input:not([type=checkbox]),select{width:100%;background:#fffcf3;border:1px solid #a99c82;color:#23362a;border-radius:11px;padding:.66rem .78rem}.field{display:grid;gap:.2rem;margin-bottom:.62rem}.checks{display:flex;flex-wrap:wrap;gap:0 1.1rem;margin:.15rem 0 .65rem}.check{display:flex;gap:.38rem;align-items:center;min-height:44px;cursor:pointer;font-size:.90rem}.check input{accent-color:var(--forest);width:19px;height:19px;min-height:0}.mainbtn{background:var(--forest);color:white;border:1px solid #173827;box-shadow:0 3px 0 #173827}.mainbtn:not(:disabled):active{box-shadow:none}.build-actions{display:flex;gap:.55rem;flex-wrap:wrap}.build-actions .mainbtn{flex:1 1 auto}.build-actions button:last-child:not(.mainbtn){flex:0 1 auto}.add-note,.empty,.privacy,.hint{color:var(--muted);font-size:.87rem;line-height:1.42}.hint{margin:.22rem 0 0}.add-note{margin:0;min-height:0}.add-note:not(:empty){margin:.7rem 0 0}.empty{padding:.6rem 0;margin:0}.options{display:grid;gap:.55rem;align-content:start}.options summary{font-weight:750;min-height:47px;padding:.7rem 0;cursor:pointer}.printopts{display:grid;gap:0 .8rem}.groups{display:grid;gap:.55rem;margin:.6rem 0}.room-title{margin:.12rem 0 0;font-size:.87rem;color:var(--forest);border-bottom:1px dashed var(--line);padding-bottom:.24rem}.item{position:relative;background:#faf1db;border:1px solid #d0bd92;border-radius:10px;padding:.6rem .7rem;overflow-wrap:anywhere}.item .number{font-variant-numeric:tabular-nums;font-weight:800;color:#394e41;font-size:.8rem}.item p{margin:.1rem 0;white-space:pre-line}.item .flags{font-weight:800;font-size:.85rem}.rowbuttons{display:flex;flex-wrap:wrap;gap:0 .5rem;margin:.2rem 0 -.3rem}.rowbuttons button{border:none;text-decoration:underline;text-underline-offset:.16em;background:transparent;box-shadow:none;min-height:44px;padding:.25rem;color:#254d39;font-size:.82rem}.rowbuttons button[data-act=delete]{color:#72382d}.privacy{margin-top:1.4rem}.paper-a4{display:none}noscript{font-weight:700;display:block;margin-bottom:1rem}
+@media(max-width:640px){.hero{grid-template-columns:1fr 88px}.work{grid-template-columns:1fr;gap:18px}}@media(max-width:360px){.hero{grid-template-columns:1fr 62px}.hero h1{font-size:1.91rem}.mast{letter-spacing:.02em}.hero{padding-top:15px}.checks{margin-bottom:.25rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}button:active{transform:none!important}}
+@page{size:A4 portrait;margin:9mm}
+@media print{body,:root{background:white;color:#111;margin:0}.site{display:none!important}body.has-print .paper-a4{display:block}.sheet{height:278mm;width:192mm;break-after:page;break-inside:avoid}.sheet:last-child{break-after:auto}.sheetbar{min-height:11mm;display:flex;justify-content:space-between;align-items:center;border-bottom:.25mm solid #111;margin-bottom:3mm;font:11pt system-ui,sans-serif}.cutgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:62mm;gap:3mm}.label-print{border:.35mm dashed #555;padding:3.5mm;break-inside:avoid;min-width:0;overflow-wrap:anywhere;color:#111;font-family:system-ui,sans-serif;line-height:1.23}.label-print h2{margin:0 0 1.8mm;font-size:23pt;font-family:system-ui,sans-serif}.label-print.long h2{font-size:18pt}.label-print p{margin:0 0 1.65mm;font-size:13pt;white-space:pre-line}.label-print .flags{font-size:11pt;font-weight:750}.label-print .number{font-size:10pt;font-weight:780;letter-spacing:.07em}}
+</style></head><body>
+<a class="jump" href="#contenu">Aller au contenu</a><div class="site"><header class="mast"><a href="../">ATELIER 365</a><span>04 · MAISON</span></header>
+<main id="contenu"><div class="hero"><div><h1>Étiquettes de cartons</h1><p>Une pièce, un contenu, une étiquette. Imprime sur papier A4 et découpe.</p></div><svg viewBox="0 0 170 133" aria-hidden="true"><path fill="#ddd0b9" d="M17 105l61 25 73-23-55-27z"/><path fill="#d3a769" d="M20 46l67-28 68 24-68 31z"/><path fill="#ab723e" d="M87 70l68-28v63l-68 25z"/><path fill="#c99253" d="M20 46l67 25v59l-67-26z"/><path fill="#f2d594" d="M47 34l11-5 66 24-11 6z"/><path fill="#f8f0d8" stroke="#fdf8eb" stroke-width="2" d="M28 64l50 18v32L28 96z"/><path stroke="#3d5d4a" stroke-width="3" stroke-linecap="round" d="M36 75l33 12m-33-3l22 8m-22 1l14 5"/><path fill="#355843" d="M109 81l35-13v15l-35 14z"/><path fill="#f7e7bf" d="M77 6l19 9-13 5-18-8z"/></svg></div>
+<div class="work"><section class="card" aria-labelledby="titre-carton"><h2 id="titre-carton">Prépare ton carton</h2><form id="form">
+<div class="field"><label for="room">Pièce</label><input id="room" list="room-list" maxlength="24" required placeholder="Ex. Cuisine"><datalist id="room-list"><option>Cuisine</option><option>Salon</option><option>Chambre</option><option>Salle de bain</option><option>Bureau</option><option>Garage</option></datalist></div>
+<div class="field"><label for="contents">Contenu</label><input id="contents" maxlength="82" required placeholder="Ex. Bols et tasses" aria-describedby="content-hint"><p id="content-hint" class="hint">Un résumé court, sans données personnelles.</p></div>
+<div class="checks"><label class="check"><input type="checkbox" id="fragile"> Fragile</label><label class="check"><input type="checkbox" id="first"> À ouvrir d’abord</label></div>
+<div class="build-actions"><button class="mainbtn" id="submit">Ajouter le carton</button><button type="button" id="example">Essayer un exemple</button><button type="button" id="cancel" hidden>Annuler</button></div><p id="status" class="add-note" role="status" aria-live="polite"></p>
+</form></section>
+<section class="card options" aria-labelledby="sheet-title"><h2 id="sheet-title">Ta planche A4</h2><p class="empty" id="sheet-status">Pas encore d’étiquette. Ajoute ton premier carton.</p>
+<button id="print" class="mainbtn" disabled>Imprimer ou enregistrer en PDF</button>
+<details id="printopts" hidden><summary>Options d’impression</summary><div class="printopts"><label class="field" for="room-filter">Pièce à imprimer<select id="room-filter"><option value="">Toutes les pièces</option></select></label><label class="check"><input type="checkbox" id="double"> 2 copies par carton (deux faces)</label></div><p class="hint">Papier A4, portrait. Dans la fenêtre d’impression, choisis 100 % et désactive les en-têtes et pieds de page.</p></details>
+<div class="groups" id="groups"></div></section></div>
+<noscript>Active JavaScript pour composer ta planche hors ligne.</noscript><p class="privacy" id="privacy">Tes cartons sont enregistrés dans ce navigateur seulement. Aucun compte, aucun envoi.</p></main></div>
+<main class="paper-a4" id="paper" aria-label="Étiquettes à imprimer"></main>
+<script>
+(()=>{'use strict';
+const $=s=>document.getElementById(s), key='atelier365-cartons-v1', pageSize=8, maxBoxes=120;
+const F=$('form'), R=$('room'), C=$('contents'), status=$('status'), groups=$('groups'), filter=$('room-filter'), copies=$('double'), paper=$('paper');
+const norm=s=>s.trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/gi,'oe').toLocaleLowerCase('fr').replace(/\s+/g,' '), clean=s=>s.trim().replace(/\s+/g,' ');
+const safe=(v,n)=>typeof v==='string'?clean(v).slice(0,n):'';
+const ordinal=id=>'#'+String(id).padStart(2,'0');
+let records=[], next=1, edit=null, persisted=true;
+try{const d=JSON.parse(localStorage.getItem(key)||'null');if(d&&Array.isArray(d.records)){const seen=new Set();records=d.records.slice(0,maxBoxes).map(b=>b&&({id:b.id,room:safe(b.room,24),contents:safe(b.contents,82),fragile:b.fragile===true,first:b.first===true})).filter(b=>b&&Number.isSafeInteger(b.id)&&b.id>0&&b.id<100000&&b.room&&b.contents&&!seen.has(b.id)&&seen.add(b.id));next=Math.max(1,...records.map(b=>b.id+1),Number.isSafeInteger(d.next)&&d.next>0&&d.next<100000?d.next:1)}}catch(_){persisted=false}
+const notify=s=>{status.textContent=s};
+const E=(tag, cls, value)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(value!==undefined)x.textContent=value;return x};
+const store=()=>{try{localStorage.setItem(key,JSON.stringify({records,next}));return ''}catch(_){persisted=false;$('privacy').textContent='Le stockage n’est pas disponible dans ce navigateur. Prépare et imprime ta planche avant de fermer cet onglet.';return ' Stockage indisponible : imprime avant de fermer.'}};
+const flags=b=>[b.fragile?'FRAGILE':'',b.first?'À OUVRIR D’ABORD':''].filter(Boolean).join(' · ');
+function catalog(){const by=new Map();for(const b of records){const k=norm(b.room);if(!by.has(k))by.set(k,{key:k,room:b.room,items:[]});by.get(k).items.push(b)}return [...by.values()].sort((a,b)=>a.room.localeCompare(b.room,'fr'))}
+function reset(){edit=null;F.reset();$('submit').textContent='Ajouter le carton';$('cancel').hidden=true;$('example').hidden=records.length>0;$('titre-carton').textContent='Prépare ton carton';R.setCustomValidity('');C.setCustomValidity('')}
+function rebuildPrint(){
+  paper.replaceChildren();const source=catalog().filter(g=>!filter.value||g.key===filter.value);
+  const labels=source.flatMap(g=>g.items.flatMap(b=>copies.checked?[b,b]:[b]));
+  document.body.classList.toggle('has-print',labels.length>0);
+  const count=labels.length,pages=Math.ceil(count/pageSize);
+  $('sheet-status').textContent=count?count+' étiquette'+(count>1?'s':'')+' · '+pages+' page'+(pages>1?'s':'')+' A4':'Pas encore d’étiquette. Ajoute ton premier carton.';
+  $('print').disabled=!count;
+  for(let p=0;p<pages;p++){
+    const a=E('section','sheet'), bar=E('div','sheetbar');bar.append(E('strong','',filter.selectedIndex>0?filter.selectedOptions[0].textContent:'Étiquettes de cartons'),E('span','',(p+1)+' / '+pages));a.append(bar);
+    const grid=E('div','cutgrid');
+    for(const b of labels.slice(p*pageSize,(p+1)*pageSize)){
+      const label=E('article','label-print'+(b.room.length>13?' long':''));
+      label.append(E('p','number','CARTON '+ordinal(b.id)),E('h2','',b.room),E('p','',b.contents));
+      if(flags(b))label.append(E('p','flags',flags(b)));grid.append(label)
+    }a.append(grid);paper.append(a)
+  }
+}
+function update(){
+  const by=catalog(), prior=filter.value;
+  const opts=[new Option('Toutes les pièces',''),...by.map(g=>new Option(g.room,g.key))];filter.replaceChildren(...opts);filter.value=by.some(g=>g.key===prior)?prior:'';
+  $('printopts').hidden=!records.length;
+  $('example').hidden=records.length>0||edit!==null;
+  let rs=$('room-list');rs.replaceChildren(...[...new Set(['Cuisine','Salon','Chambre','Salle de bain','Bureau','Garage',...by.map(g=>g.room)])].map(x=>E('option','',x)));
+  groups.replaceChildren();for(const g of by){groups.append(E('h3','room-title',g.room+' · '+g.items.length));for(const b of g.items){
+    const art=E('article','item');
+    art.append(E('span','number',ordinal(b.id)),E('p','',b.contents));
+    if(flags(b))art.append(E('p','flags',flags(b)));const controls=E('div','rowbuttons');
+    for(const [act,name] of [['edit','Modifier'],['delete','Retirer']]){const bt=E('button','',name);bt.type='button';bt.dataset.act=act;bt.dataset.id=b.id;bt.setAttribute('aria-label',name+' le carton '+ordinal(b.id));controls.append(bt)}art.append(controls);groups.append(art)
+  }}
+  rebuildPrint()
+}
+F.addEventListener('submit',e=>{
+  e.preventDefault();let room=safe(R.value,24),contents=safe(C.value,82);
+  R.setCustomValidity(room?'':'Écris le nom de la pièce.');C.setCustomValidity(contents?'':'Écris un résumé du contenu.');
+  if(!F.reportValidity())return;
+  if(edit===null&&(records.length>=maxBoxes||next>=100000)){notify('Limite de cartons atteinte. Retire un carton avant de continuer.');return}
+  room=records.find(b=>b.id!==edit&&norm(b.room)===norm(room))?.room||room;
+  const b={id:edit===null?next++:edit,room,contents,fragile:$('fragile').checked,first:$('first').checked};
+  const mode=edit===null?'ajouté':'modifié';
+  if(edit===null)records.push(b);else records=records.map(old=>old.id===edit?b:old);
+  const message=store();reset();update();R.value=room;if(mode==='ajouté')C.focus();else groups.querySelector('button[data-act="edit"][data-id="'+b.id+'"]')?.focus();
+  notify('Carton '+ordinal(b.id)+' '+mode+'.'+message)
+});
+['input','change'].forEach(a=>[R,C].forEach(n=>n.addEventListener(a,()=>n.setCustomValidity(''))));
+$('cancel').onclick=()=>{const id=edit;reset();update();notify('Modification annulée.');groups.querySelector('button[data-act="edit"][data-id="'+id+'"]')?.focus()};
+$('example').onclick=()=>{if(records.length||edit!==null)return;R.value='Cuisine';C.value='Bols et tasses';$('fragile').checked=true;notify('Exemple prêt. Ajoute le carton pour voir la planche.');$('submit').focus()};
+groups.addEventListener('click',e=>{
+  const bt=e.target.closest('button[data-act]');if(!bt)return;const id=Number(bt.dataset.id),b=records.find(x=>x.id===id);if(!b)return;
+  if(bt.dataset.act==='edit'){edit=id;R.value=b.room;C.value=b.contents;$('fragile').checked=b.fragile;$('first').checked=b.first;$('submit').textContent='Enregistrer les modifications';$('titre-carton').textContent='Modifier le carton '+ordinal(id);$('cancel').hidden=false;$('example').hidden=true;notify('Modification du carton '+ordinal(id)+'.');R.focus();return}
+  const msg='Carton '+ordinal(id)+' retiré.';records=records.filter(x=>x.id!==id);if(edit===id)reset();store();update();notify(msg+' ');
+  const undo=E('button','','Annuler le retrait');undo.type='button';status.append(undo);
+  undo.onclick=()=>{const current=new Set(records.map(x=>x.id));if(!current.has(id)&&records.length<maxBoxes){records.push(b);records.sort((aa,bb)=>aa.id-bb.id);store();update()}notify('Carton '+ordinal(id)+' rétabli.');groups.querySelector('button[data-act="delete"][data-id="'+id+'"]')?.focus()};undo.focus()
+});
+filter.onchange=rebuildPrint;copies.onchange=rebuildPrint;
+$('print').onclick=()=>{if(!$('print').disabled)window.print()};window.addEventListener('beforeprint',rebuildPrint);
+if(!persisted)$('privacy').textContent='Le stockage n’est pas disponible dans ce navigateur. Prépare et imprime ta planche avant de fermer cet onglet.';
+update();
+})();
+</script></body></html>
