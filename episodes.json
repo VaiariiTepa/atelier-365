@@ -1,0 +1,50 @@
+{
+  "timezone": "Pacific/Tahiti",
+  "repository": "VaiariiTepa/atelier-365",
+  "page": "https://www.facebook.com/profile.php?id=61597369156854",
+  "episodes": [
+    {
+      "id": "001",
+      "slug": "menus-de-placard",
+      "titre": "Menus de placard",
+      "date": "2026-12-17",
+      "etat": "publié et contrôlé",
+      "application": "https://vaiariitepa.github.io/atelier-365/menus-de-placard/",
+      "reel": "https://www.facebook.com/reel/1721527896265483",
+      "commit": "cf5e5744585dedbce542bb29b7ae6162e3eb2aa5"
+    },
+    {
+      "id": "002",
+      "slug": "feuilles-a-transmettre",
+      "titre": "Feuilles à transmettre",
+      "etat": "publié et contrôlé",
+      "description": "Note les pièces, coche celles qui sont prêtes et copie ou imprime ce qu’il reste à joindre.",
+      "application": "https://vaiariitepa.github.io/atelier-365/feuilles-a-transmettre/",
+      "commit": "be89f1cf034e9aea957041d60da7d374f2ed8b4d",
+      "reel": "https://www.facebook.com/reel/1488670745924714",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "003",
+      "slug": "cartes-de-recitation",
+      "titre": "Cartes de récitation",
+      "etat": "publié et contrôlé",
+      "description": "Récite d’abord, retourne la carte, puis reprends uniquement ce qui reste à revoir.",
+      "application": "https://vaiariitepa.github.io/atelier-365/cartes-de-recitation/",
+      "commit": "be89f1cf034e9aea957041d60da7d374f2ed8b4d",
+      "reel": "https://www.facebook.com/reel/4749928248660482",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "004",
+      "slug": "etiquettes-de-cartons",
+      "titre": "Étiquettes de cartons",
+      "etat": "publié et contrôlé",
+      "description": "Prépare des étiquettes par pièce et imprime une planche A4 lisible.",
+      "application": "https://vaiariitepa.github.io/atelier-365/etiquettes-de-cartons/",
+      "commit": "be89f1cf034e9aea957041d60da7d374f2ed8b4d",
+      "reel": "https://www.facebook.com/reel/1221841314048978",
+      "date": "2026-12-17"
+    }
+  ]
+}
