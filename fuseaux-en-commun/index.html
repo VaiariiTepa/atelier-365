@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Trouve un vrai créneau commun entre Tahiti et jusqu’à trois autres lieux. Gratuit, sans compte.">
+<meta name="theme-color" content="#173243"><title>Fuseaux en commun · Atelier 365</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header class="intro">
+  <div class="eyebrow"><span aria-hidden="true">✦</span> ATELIER 365 <span class="no">OUTIL 009</span></div>
+  <div class="title"><div><h1>Fuseaux<br>en commun</h1><p>Un appel entre Tahiti et ailleurs ? Trouve l’heure qui convient à tout le monde.</p></div>
+  <svg class="globe" viewBox="0 0 180 155" aria-hidden="true"><defs><clipPath id="disk"><circle cx="90" cy="76" r="55"/></clipPath></defs>
+    <ellipse cx="90" cy="135" rx="61" ry="10" fill="#102839"/>
+    <circle cx="92" cy="82" r="58" fill="#0c2633"/><circle cx="90" cy="76" r="55" fill="#e7b564"/>
+    <g clip-path="url(#disk)"><path d="M35 76a55 55 0 0 1 110 0z" fill="#9ad7d0"/><path d="M35 77h110m-107 19h104M44 52h93m-45-31c-40 32-40 78 0 110m0-110c40 32 40 78 0 110m0-110v110" fill="none" stroke="#284858" stroke-width="2" opacity=".6"/>
+    <path d="M136 26c-3 25-12 33-31 33l-9 11 13 5 11 16 12-3 22-54zM33 73l15-10 21 5 10 8-6 17-22 11-24-16z" fill="#258674"/></g>
+    <circle cx="57" cy="91" r="9" fill="#ff6c57" stroke="#fff3d6" stroke-width="3"/><circle cx="117" cy="53" r="8" fill="#ff6c57" stroke="#fff3d6" stroke-width="3"/>
+    <path d="M58 89q12-45 59-37" fill="none" stroke="#fff3d6" stroke-width="3" stroke-dasharray="3 6" stroke-linecap="round"/>
+    <path d="M155 18v15m-8-7h16M23 37v10m-5-5h10" stroke="#f9cb7a" stroke-width="2" stroke-linecap="round"/>
+  </svg></div>
+</header>
+<form id="planner" novalidate>
+  <div class="topline"><label for="date">Date à Tahiti <input id="date" name="date" type="date" min="2020-01-01" max="2100-12-31" required></label>
+  <label for="duration">Durée de l’appel <select id="duration" name="duration"><option value="30">30 minutes</option><option value="60">1 heure</option></select></label></div>
+  <div class="formhead"><h2>Où et quand ?</h2><p>Indique les heures qui conviennent dans chaque lieu.</p></div>
+  <div id="places"></div>
+  <button id="add" type="button" class="subtle">+ Ajouter un lieu</button>
+  <div class="action"><button class="primary" type="submit">Chercher un créneau <span aria-hidden="true">→</span></button></div>
+  <p id="state" role="status" aria-live="polite"></p>
+</form>
+<section id="results" aria-labelledby="r-title" hidden><h2 id="r-title" tabindex="-1">Créneaux en commun</h2><p id="summary"></p><ul id="matches"></ul><button id="more" type="button" class="subtle" hidden>Afficher les suivants</button></section>
+<noscript><p>Active JavaScript pour calculer les fuseaux dans ton navigateur.</p></noscript>
+<footer>Sans compte, sans envoi de données. Le calcul utilise les règles de fuseau de ton navigateur et propose des départs à l’heure ou à la demi-heure.</footer>
+</main><script type="module" src="./view.mjs"></script></body></html>

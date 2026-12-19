@@ -85,6 +85,46 @@
       "etat": "en ligne — Reel à publier",
       "description": "Compare deux sens de découpe pour préparer des fonds de tiroirs.",
       "application": "https://vaiariitepa.github.io/atelier-365/tiroirs-sur-mesure/"
+    },
+    {
+      "id": "009",
+      "slug": "fuseaux-en-commun",
+      "titre": "Fuseaux en commun",
+      "date": "2026-12-19",
+      "heure_tahiti_prevue": "08:00",
+      "etat": "application en ligne",
+      "description": "Trouve les créneaux qui se recoupent entre Tahiti et d’autres fuseaux.",
+      "application": "https://vaiariitepa.github.io/atelier-365/fuseaux-en-commun/"
+    },
+    {
+      "id": "010",
+      "slug": "colis-au-gabarit",
+      "titre": "Colis au gabarit",
+      "date": "2026-12-19",
+      "heure_tahiti_prevue": "11:00",
+      "etat": "application en ligne",
+      "description": "Compare un carton à un gabarit et vois quelle dimension coince.",
+      "application": "https://vaiariitepa.github.io/atelier-365/colis-au-gabarit/"
+    },
+    {
+      "id": "011",
+      "slug": "a-utiliser-dabord",
+      "titre": "À utiliser d’abord",
+      "date": "2026-12-19",
+      "heure_tahiti_prevue": "14:00",
+      "etat": "application en ligne",
+      "description": "Range les produits que tu veux penser à utiliser, selon tes propres priorités.",
+      "application": "https://vaiariitepa.github.io/atelier-365/a-utiliser-dabord/"
+    },
+    {
+      "id": "012",
+      "slug": "depart-a-rebours",
+      "titre": "Départ à rebours",
+      "date": "2026-12-19",
+      "heure_tahiti_prevue": "17:00",
+      "etat": "application en ligne",
+      "description": "Pars d’une heure d’arrivée et retrouve quand lancer chaque étape.",
+      "application": "https://vaiariitepa.github.io/atelier-365/depart-a-rebours/"
     }
   ]
 }

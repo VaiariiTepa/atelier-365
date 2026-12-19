@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Calcule quand commencer à te préparer à partir de ton heure d’arrivée et des durées de chaque étape."><title>Départ à rebours · Atelier 365</title><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body><main><span class="badge">✸ ATELIER 365 <b>012</b></span><header>
+<div><h1>Départ<br>à rebours<span>.</span></h1><p>Ton heure d’arrivée est fixée ? Retrouve le bon moment pour commencer.</p></div>
+<svg viewBox="0 0 212 200" aria-hidden="true" class="diorama"><defs><pattern id="pap" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#182a32" opacity=".16"/></pattern></defs><path d="M16 132h181v34l-51 27H32L16 169z" fill="#976547"/><path d="M16 132l37-26h122l22 26-51 33H32z" fill="#f6ca8c" stroke="#e9a65d" stroke-width="2"/><path d="M45 141c50-35 119 11 121-36S84 92 93 70" fill="none" stroke="#263f4a" stroke-width="19"/><path d="M45 141c50-35 119 11 121-36S84 92 93 70" fill="none" stroke="#ffd985" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="91" cy="65" r="51" fill="#27444b"/><circle cx="88" cy="58" r="50" fill="#fff1d4" stroke="#476467" stroke-width="4"/><circle cx="88" cy="58" r="44" fill="url(#pap)"/><circle cx="88" cy="58" r="37" fill="#fff1d4" stroke="#3e676a" stroke-width="3" stroke-dasharray="2 7"/><path d="M88 58V36m0 22L67 50" stroke="#294a51" stroke-width="6" stroke-linecap="round"/><circle cx="88" cy="58" r="5" fill="#a14428"/><path d="M47 99h21l7 35H40z" fill="#a6492c"/><path d="M44 103h24l5 28H38z" fill="#e2985c"/><path d="M44 117h26m-17-13v26" stroke="#673923" opacity=".6" stroke-width="2"/><path d="M175 57v37m0-36h27l-8 9 8 9h-27" fill="#e5a044" stroke="#37494c" stroke-width="3" stroke-linejoin="round"/></svg></header>
+<div class="workspace">
+<form id="planner" novalidate><div class="panel-heading"><h2>Préparer mon départ</h2><button class="minor" type="button" id="example">Voir un exemple</button></div>
+<div class="when"><label>Date d’arrivée<input id="date" type="date" required min="1900-01-01" max="2199-12-31"></label><label>Heure d’arrivée<input id="time" type="time" required></label></div>
+<fieldset><legend>Étapes, dans l’ordre</legend><p class="hint">De la préparation jusqu’au lieu de rendez-vous.</p><div id="steps"></div><button type="button" class="minor" id="add">＋ Ajouter une étape</button></fieldset>
+<label class="margin">Marge à l’arrivée <span><input id="margin" type="number" value="5" required min="0" max="1440" step="1"> min</span></label>
+<p id="error" role="alert" hidden></p>
+<button class="action" type="submit">Calculer mon départ <span aria-hidden="true">↗</span></button>
+</form>
+<section id="result-card" class="result"><p class="index">TA FEUILLE DE ROUTE</p><h2 id="result-title" tabindex="-1">Quand commencer ?</h2><p id="result-detail" role="status">Renseigne ton heure et tes durées pour voir ton parcours.</p><ol id="timeline" hidden></ol><button type="button" id="copy" class="minor on-dark" hidden>Copier le planning</button><p id="copy-status" role="status"></p></section>
+</div>
+<footer><p>Calcul selon l’heure affichée, dans un seul fuseau, sans estimation du trajet. Les brouillons restent dans ce navigateur.</p><button type="button" id="reset" class="minor">Effacer mon brouillon</button></footer>
+</main></body></html>
