@@ -125,6 +125,46 @@
       "etat": "application en ligne",
       "description": "Pars d’une heure d’arrivée et retrouve quand lancer chaque étape.",
       "application": "https://vaiariitepa.github.io/atelier-365/depart-a-rebours/"
+    },
+    {
+      "id": "013",
+      "slug": "parts-sans-reste",
+      "titre": "Parts sans reste",
+      "date": "2026-12-20",
+      "heure_tahiti_prevue": "08:00",
+      "etat": "publication prévue",
+      "description": "Distribue des objets entiers au prorata des effectifs, sans jamais perdre une unité.",
+      "application": "https://vaiariitepa.github.io/atelier-365/parts-sans-reste/"
+    },
+    {
+      "id": "014",
+      "slug": "deux-listes-cote-a-cote",
+      "titre": "Deux listes côte à côte",
+      "date": "2026-12-20",
+      "heure_tahiti_prevue": "11:00",
+      "etat": "publication prévue",
+      "description": "Retrouve ce qui est seulement à gauche, commun aux deux, ou seulement à droite.",
+      "application": "https://vaiariitepa.github.io/atelier-365/deux-listes-cote-a-cote/"
+    },
+    {
+      "id": "015",
+      "slug": "rythme-de-narration",
+      "titre": "Rythme de narration",
+      "date": "2026-12-20",
+      "heure_tahiti_prevue": "14:00",
+      "etat": "publication prévue",
+      "description": "Estime la durée d’une voix off avant d’enregistrer, en comptant les pauses entre paragraphes.",
+      "application": "https://vaiariitepa.github.io/atelier-365/rythme-de-narration/"
+    },
+    {
+      "id": "016",
+      "slug": "noms-en-ordre",
+      "titre": "Noms en ordre",
+      "date": "2026-12-20",
+      "heure_tahiti_prevue": "17:00",
+      "etat": "publication prévue",
+      "description": "Prépare un plan de renommage cohérent, avec une date, un sujet et un numéro. Aucun fichier n’est modifié.",
+      "application": "https://vaiariitepa.github.io/atelier-365/noms-en-ordre/"
     }
   ]
 }

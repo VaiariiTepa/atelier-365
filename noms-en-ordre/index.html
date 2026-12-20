@@ -1,0 +1,112 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Prépare un plan de renommage cohérent, avec une date, un sujet et un numéro. Aucun fichier n’est modifié."><title>Noms en ordre · Atelier 365</title><style>*{box-sizing:border-box}html{color:#2d2640;background:#e7edf6;font:16px/1.5 system-ui,sans-serif;color-scheme:light}body{margin:0}main{margin:auto;max-width:70rem;padding:clamp(1rem,4vw,3rem)}a{color:#413369}:focus-visible{outline:3px solid #5b4b8a;outline-offset:4px}header{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap;margin:0 0 1rem}.brand{font-weight:800;text-decoration:none;letter-spacing:.03em}.id{padding:.25rem .7rem;border-radius:100px;background:#f9faff;font-size:.87rem;font-weight:750}.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:1.8rem;background:var(--pale);padding:clamp(1.25rem,5.5vw,3.5rem);box-shadow:inset 0 3px 0 #fffb,inset 0 -5px 0 #291d541a,0 12px 30px #2d264017;margin-bottom:1.5rem}.hero h1{font-size:clamp(2rem,6vw,4rem);letter-spacing:-.05em;line-height:1.05;margin:.15em 0 .35em;max-width:13ch}.hero p{margin:.3em 0;max-width:44ch}.eyebrow{font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:.12em}.paper{position:absolute;right:-.9rem;bottom:-1rem;border-radius:30%;transform:rotate(-12deg);height:clamp(5rem,18vw,12rem);aspect-ratio:1;display:grid;place-items:center;font-size:clamp(2.4rem,8vw,6rem);background:var(--accent);box-shadow:inset 0 5px 0 #fffb,0 8px 0 #67546250;z-index:-1;opacity:.68}.workspace{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:1rem}.panel{min-width:0;border-radius:1.6rem;background:#fbfbff;box-shadow:inset 0 -5px 0 #ddd9e9,0 8px 21px #33215c13;padding:clamp(1rem,3vw,1.7rem)}h2{font-size:1.3rem;line-height:1.2;margin:0 0 1rem}label{display:block;font-weight:750;margin-bottom:.25rem}small{display:block;color:#595169;margin:.2rem 0}.field{margin:0 0 .8rem}textarea,input:not([type=checkbox]){display:block;max-width:100%;width:100%;border:1px solid #c2becf;border-radius:.7rem;padding:.55rem .65rem;font:inherit;background:#fff;color:#2d2640}textarea{min-height:5.7em;resize:vertical}input[type=checkbox]{inline-size:1.12em;block-size:1.12em;accent-color:#5b4b8a;vertical-align:middle}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:1rem 0 .4rem}button{border:0;border-radius:.8rem;padding:.64rem .9rem;cursor:pointer;min-height:44px;font:700 1rem/1.2 system-ui;color:#2d2640;background:#eeecf6;box-shadow:inset 0 -.15rem 0 #2d26401a}button.primary{background:var(--accent)}button:disabled{opacity:.48;cursor:not-allowed}.result{min-height:7rem}.cards{display:grid;gap:.55rem}.chip{min-width:0;overflow-wrap:anywhere;background:#f0edf8;padding:.55rem .68rem;border-radius:.65rem}.chip strong{display:block}.big{display:block;font-size:2.4rem;line-height:1.05;letter-spacing:-.045em;margin-bottom:.45rem}ul{padding-inline-start:1.25rem}.chip ul{margin:.35rem 0}.msg{min-height:1.4em;margin:.2em 0;color:#652d45}.ok{color:#275a4d}.muted{color:#595169}.alert{color:#652d45}.result footer{font-size:.88rem;margin-top:1rem}.sources{margin-top:1.1rem;color:#595169}.skip{position:absolute;left:1rem;top:-9rem;background:white;padding:.5rem}.skip:focus{top:.3rem;z-index:3}.all{overflow-wrap:anywhere}[hidden]{display:none!important}@media(max-width:700px){.workspace{grid-template-columns:1fr}.hero p{max-width:34ch}.paper{opacity:.28}}@media(prefers-reduced-motion:no-preference){button{transition:transform .16s ease}button:active{transform:translateY(2px)}.paper{animation:show .7s cubic-bezier(.22,1,.36,1)}@keyframes show{from{transform:translateY(2rem) rotate(-19deg);opacity:.2}}}:root{--accent:#a8bffa;--pale:#dde6ff}</style></head><body data-app="16" data-slug="noms-en-ordre"><a class="skip" href="#outil">Aller à l’outil</a><main><header><a class="brand" href="../">Atelier 365</a><span class="id">A016 · Gratuit · Sans compte</span></header><section class="hero"><p class="eyebrow">Ranger</p><h1>Noms en ordre</h1><p>Prépare un plan de renommage cohérent, avec une date, un sujet et un numéro. Aucun fichier n’est modifié.</p><div class="paper" aria-hidden="true">🗃️</div></section><div class="workspace" id="outil"><section class="panel"><h2>Ta saisie</h2><p class="muted">Colle des noms existants. Obtiens une liste de propositions à vérifier.</p><form id="tool" novalidate><div class="field"><label for="date">Date du lot</label><input id="date" type="date" value="2026-12-20"></div><div class="field"><label for="prefix">Sujet du lot</label><input id="prefix" type="text" value="Réunion Paea"></div><div class="field"><label for="names">Noms existants</label><textarea id="names" aria-describedby="names-hint" spellcheck="false" maxlength="100000">IMG_7080.JPG
+notes-reunion.pdf
+Sauvegarde TAR.tar.gz</textarea><small id="names-hint">Un nom par ligne, sans chemin de dossier.</small></div><div class="actions"><button class="primary" type="submit">Préparer les nouveaux noms</button><button id="example-reset" type="button">Réinitialiser l’exemple</button></div><p id="message" class="msg" role="alert"></p></form></section><section class="panel result" aria-labelledby="result-head"><h2 id="result-head">Résultat</h2><div id="output" class="all" role="status" aria-live="polite"></div><div class="actions"><button id="save" type="button" disabled>Télécharger en texte</button></div><footer><p>Données traitées uniquement dans ce navigateur. Rien n’est envoyé ni sauvegardé par l’outil.</p><p>Les extensions reconnues sont conservées en minuscules, y compris .tar.gz. Le plan ne parcourt aucun dossier : vérifie les conflits avec les autres fichiers avant de renommer manuellement.</p></footer></section></div><p class="sources">Pour aller plus loin : <a href="https://records-express.blogs.archives.gov/2017/08/22/best-practices-for-file-naming/">National Archives, bonnes pratiques pour les noms de fichiers</a>.</p></main><script>'use strict';
+(function(global){
+const err = s => {throw Error(s)};
+const lines = s => String(s).split(/\r\n|\r|\n/).map(x=>x.trim()).filter(Boolean);
+const safeNumber = x => /^\d+$/.test(String(x).trim()) && Number.isSafeInteger(Number(x));
+const bounds=(v,a,b,msg)=>safeNumber(v)&&Number(v)>=a&&Number(v)<=b?Number(v):err(msg);
+const normalize=(s,loose)=>String(s).normalize('NFC').replace(/\s+/gu,' ').trim() && (loose ? String(s).normalize('NFC').replace(/\s+/gu,' ').trim().toLocaleLowerCase('fr') : String(s).normalize('NFC').replace(/\s+/gu,' ').trim());
+function parts(total,rows) {
+ total=bounds(total,0,10000000,'Entre un nombre entier d’objets compris entre 0 et 10 000 000.');
+ let names = new Set(), sum=0;
+ rows=lines(rows).map((s,i)=>{const m=s.match(/^([^;]+);\s*(\d+)$/u);if(!m||!m[1].trim())err(`Ligne ${i+1} : écris « Groupe ; effectif ».`);const group=m[1].trim(), key=normalize(group,true); if(names.has(key))err(`Groupe « ${group} » présent deux fois.`);names.add(key);const weight=bounds(m[2],1,1000000,'Les effectifs vont de 1 à 1 000 000.');sum+=weight;return {group,weight,i};});
+ if(!rows.length||rows.length>120)err('Ajoute de 1 à 120 groupes.');
+ let assigned=0;
+ rows.forEach(v=> {const amount=total*v.weight;v.base=Math.floor(amount/sum);v.remainder=amount%sum;v.count=v.base;assigned+=v.count;});
+ const rest=total-assigned;
+ [...rows].sort((a,b)=>b.remainder-a.remainder||a.i-b.i).slice(0,rest).forEach(v=>v.count++);
+ return {rows,total,sum,rest};
+}
+function lists(a,b,loose) {
+ if(String(a).length+String(b).length>200000)err('La comparaison est limitée à 200 000 caractères au total.');
+ const left=lines(a),right=lines(b);
+ if(!left.length&&!right.length)err('Colle au moins une ligne dans l’une des listes.');
+ const loc=(arr)=>{const m=new Map();for(const v of arr){const n=normalize(v,loose); if(n&&!m.has(n))m.set(n,v)}return m;};
+ const L=loc(left),R=loc(right);
+ return {left:[...L].filter(([k])=>!R.has(k)).map(([,v])=>v),both:[...L].filter(([k])=>R.has(k)).map(([,v])=>v),right:[...R].filter(([k])=>!L.has(k)).map(([,v])=>v),dupL:left.length-L.size,dupR:right.length-R.size};
+}
+function rhythm(text,pace,pause,goal) {
+ pace=bounds(pace,60,250,'Choisis un débit de 60 à 250 mots par minute.');
+ pause=bounds(pause,0,300,'Indique une pause de 0 à 300 secondes par ligne vide.');
+ goal=bounds(goal,0,3600,'La cible va de 0 à 3 600 secondes (0 : sans cible).');
+ if(String(text).length>30000)err('Le texte est limité à 30 000 caractères.');
+ const blocks=String(text).trim().split(/\r?\n[ \t]*\r?\n(?:[ \t]*\r?\n)*/).filter(x=>x.trim());
+ const count=x=>Array.from(new Intl.Segmenter('fr',{granularity:'word'}).segment(x)).filter(w=>w.isWordLike).length;
+ let words=0,paragraphs=[];
+ for(const b of blocks){const size=count(b);if(!size)continue;words+=size;paragraphs.push(size);}
+ if(!words)err('Colle ou écris au moins un mot.');
+ const gaps=paragraphs.length-1, all=words*60/pace+gaps*pause;
+ return {words,paragraphs, pace,pause,gaps,all,goal,min:words*60/Math.min(250,pace+15)+gaps*pause,max:words*60/Math.max(60,pace-15)+gaps*pause};
+}
+function filePlan(date,prefix,rows) {
+ const stamp=String(date),dt=new Date(stamp+'T00:00:00Z');
+ if(!/^\d{4}-\d\d-\d\d$/.test(stamp)||!Number.isFinite(dt.getTime())||dt.toISOString().slice(0,10)!==stamp||stamp<'1900-01-01')err('Choisis une date réelle à partir de 1900.');
+ const stem=String(prefix).normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-+$)/g,'').slice(0,36);
+ if(!stem)err('Donne un sujet lisible, par exemple « Reunion Paea ».');
+ const names=lines(rows); if(!names.length||names.length>500)err('Ajoute de 1 à 500 noms, un par ligne.');
+ const seen=new Set();
+ const result=names.map((v,i)=>{
+  if(v.length>200||/[/\\\u0000-\u001F\u007F]/u.test(v)||/^\.{1,2}$/.test(v))err(`Ligne ${i+1} : colle un nom seul, pas un chemin.`);
+  const key=v.normalize('NFC').toLowerCase();if(seen.has(key))err(`Nom répété à la ligne ${i+1} : vérifie le lot.`);seen.add(key);
+  const ext=v.match(/^.+?(\.(?:tar\.(?:gz|bz2|xz|zst)|[a-z0-9]{1,12}))$/i);
+  const ext2=ext?ext[1].toLowerCase():'';
+  return {original:v, name:`${stamp}_${stem}_${String(i+1).padStart(3,'0')}${ext2}`,noExtension:!ext};
+ });
+ const conflicts=result.filter(r=>seen.has(r.name.toLowerCase())&&r.original.toLowerCase()!==r.name.toLowerCase());
+ return {result, conflicts};
+}
+const A={parts,lists,rhythm,filePlan};
+if(typeof module==='object')module.exports=A;else global.AtlasEngine=A;
+})(typeof globalThis==='object'?globalThis:this);
+</script><script>'use strict';
+const id=x=>document.getElementById(x);
+const E=AtlasEngine;
+const type=Number(document.body.dataset.app),form=id('tool'),output=id('output'),error=id('message'),save=id('save');
+const field=x=>id(x).value;
+function el(tag,txt,cls){const a=document.createElement(tag);if(txt!==undefined)a.textContent=txt;if(cls)a.className=cls;return a;}
+function card(title,sub){const box=el('div',undefined,'chip');box.append(el('strong',title));if(sub)box.append(el('span',sub));return box;}
+function sec(n){const t=Math.round(n);return (t>=60?Math.floor(t/60)+' min ':'')+(t%60)+' s';}
+function format(x){return Number(x).toLocaleString('fr');}
+let exportText='';
+function run(ev){
+ if(ev)ev.preventDefault();
+ output.replaceChildren(); error.textContent='';save.disabled=true;
+ try {
+ const stack=el('div',undefined,'cards');
+ if(type===13){
+ const k=E.parts(field('total'),field('groups'));
+ output.append(el('strong',format(k.total)+' répartis','big'));
+ stack.append(...k.rows.map(x=>card(x.group+' · '+format(x.count),format(x.weight)+' personne(s) · '+format(x.base)+' en part entière'+(x.count>x.base?' + 1 sur le reste':''))));
+ exportText=k.rows.map(x=>x.group+' : '+x.count).join('\n'); 
+ } else if(type===14){
+ const k=E.lists(field('left'),field('right'),id('loose').checked);
+ const row=(label,arr)=>{const a=card(label+' · '+arr.length);if(arr.length){const ls=el('ul');for(const x of arr)ls.append(el('li',x));a.append(ls)}else a.append(el('span','Aucun élément'));return a;};
+ const sections=[['Seulement A',k.left],['En commun',k.both],['Seulement B',k.right]];
+ stack.append(...sections.map(([t,v])=>row(t,v)));
+ if(k.dupL||k.dupR)stack.append(el('p',`Répétitions ignorées : ${k.dupL} en A et ${k.dupR} en B.`,'muted'));
+ exportText=sections.map(([t,v])=>t+'\n'+v.join('\n')).join('\n\n');
+ } else if(type===15){
+ const k=E.rhythm(field('text'),field('pace'),field('pause'),field('goal'));
+ output.append(el('strong','≈ '+sec(k.all),'big'));
+ stack.append(card(k.words+' mots · '+k.gaps+' pause(s)','Selon le rythme : '+sec(k.min)+' à '+sec(k.max)));
+ if(k.goal)stack.append(card(k.all>k.goal?'Cible dépassée d’environ '+sec(k.all-k.goal):'Marge estimée : '+sec(k.goal-k.all),'Pour une cible de '+sec(k.goal)+'.'));
+ exportText=`Estimation : ${sec(k.all)}\n${k.words} mots · ${k.pace} mots/minute · pauses : ${k.gaps} × ${k.pause} s\nPlage estimée : ${sec(k.min)} à ${sec(k.max)}`;
+ } else {
+ const k=E.filePlan(field('date'),field('prefix'),field('names'));
+ output.append(el('strong',k.result.length+' nom(s)','big'));
+ stack.append(...k.result.map(x=>card(x.name,x.original+(x.noExtension?' · extension non reconnue, non ajoutée':''))));
+ if(k.conflicts.length)stack.append(el('p','Conflit potentiel avec les noms existants saisis : '+k.conflicts.map(x=>x.name).join(', '),'alert'));
+ exportText=k.result.map(x=>x.original+' → '+x.name).join('\n');
+ }
+ output.append(stack);save.disabled=false;
+ } catch(e){error.textContent=e.message;output.append(el('p','Corrige la saisie puis réessaie.','muted'));}
+}
+form.addEventListener('submit',run);
+id('example-reset').addEventListener('click',()=>{form.reset();run();});
+save.addEventListener('click',()=>{
+ const a=el('a'),u=URL.createObjectURL(new Blob([exportText+'\n'],{type:'text/plain;charset=utf-8'}));
+ a.href=u;a.download=document.body.dataset.slug+'-resultat.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+});
+run();
+</script></body></html>
