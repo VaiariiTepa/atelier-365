@@ -25,10 +25,12 @@ async function doCopy(){if(!saved)return;try{await navigator.clipboard.writeText
 copy.addEventListener('click',doCopy);
 
 const scale=!!$('to'), from=$('from'), to=$('to'), lines=$('lines'), summary=$('summary'),ul=$('rows'), approximate=$('round');
+const validPortions=(field,n)=>field.validity.valid&&Number.isInteger(n)&&n>=1&&n<=1000;
 function update(){
  ul.replaceChildren(); approximate.hidden=true;
- if(!from.validity.valid||(scale&&!to.validity.valid)){summary.textContent='Saisis un nombre entier entre 1 et 1 000.';error([]);allow('');return}
- const mul=scale?BigInt(to.value):1n,div=BigInt(from.value), results=[],warn=[]; let roundedAny=false;
+ const source=from.valueAsNumber,target=scale?to.valueAsNumber:1;
+ if(!validPortions(from,source)||(scale&&!validPortions(to,target))){summary.textContent='Saisis un nombre entier entre 1 et 1 000.';error([]);allow('');return}
+ const mul=BigInt(target),div=BigInt(source), results=[],warn=[]; let roundedAny=false;
  const inp=lines.value.split(/\r?\n/);inp.forEach((line,i)=>{
  if(!line.trim())return;
  const bits=line.split('|').map(s=>s.trim()), p=parse(bits[0],false);
@@ -36,8 +38,8 @@ function update(){
  const [v,k]=p,n=v*mul*1000n,d=div*10n**BigInt(k),a=n/d,rem=n%d,rounded=a+(2n*rem>=d?1n:0n);
  const shown=(rem?'≈ ':'')+fmt(rounded,3)+(bits[1]?' '+bits[1]:'');roundedAny||=rem!==0n;row(ul,bits[2],shown);results.push(shown+' '+bits[2]);
  });
- const n=results.length; summary.textContent=n?(n+(n>1?' ingrédients calculés':' ingrédient calculé')+ (scale?' pour '+to.value+' portions.':' pour une portion.')):'Aucune quantité calculée.';
+ const n=results.length; summary.textContent=n?(n+(n>1?' ingrédients calculés':' ingrédient calculé')+ (scale?' pour '+target+' portions.':' pour une portion.')):'Aucune quantité calculée.';
  approximate.hidden=!roundedAny;error(warn);allow(n?results.join('\n'):'');
 }
-[lines,from,to].filter(Boolean).forEach(e=>e.addEventListener('input',update));$('reset').onclick=()=>{F.reset();update()};F.onsubmit=e=>{e.preventDefault();update()};update();
+[lines,from,to].filter(Boolean).forEach(e=>e.addEventListener('input',update));$('reset').onclick=()=>{HTMLFormElement.prototype.reset.call(F);update()};F.onsubmit=e=>{e.preventDefault();update()};update();
 </script></body></html>
