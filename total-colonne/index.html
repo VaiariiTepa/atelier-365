@@ -32,5 +32,5 @@ function update(){
  sum.textContent=n?fmt(tot,digits,false):'—';
  count.textContent=n+' '+(n===1?'ligne comptée':'lignes comptées')+' · '+warn.length+' '+(warn.length===1?'ligne ignorée':'lignes ignorées');error(warn);allow(n?sum.textContent:'');
 }
-lines.addEventListener('input',update);$('reset').onclick=()=>{F.reset();update()};F.onsubmit=e=>{e.preventDefault();update()};update();
+lines.addEventListener('input',update);$('reset').onclick=()=>{HTMLFormElement.prototype.reset.call(F);update()};F.onsubmit=e=>{e.preventDefault();update()};update();
 </script></body></html>

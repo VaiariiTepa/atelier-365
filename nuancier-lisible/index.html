@@ -32,5 +32,5 @@ function update(){
  preview.style.color=f;preview.style.backgroundColor=b;error([]);allow('Texte : '+f.toUpperCase()+'\nFond : '+b.toUpperCase());
 }
 fg.oninput=bg.oninput=update;fp.oninput=()=>{fg.value=fp.value;update()};bp.oninput=()=>{bg.value=bp.value;update()};$('swap').onclick=()=>{[fg.value,bg.value]=[bg.value,fg.value];update()};
-$('reset').onclick=()=>{F.reset();update()};F.onsubmit=e=>{e.preventDefault();update()};update();
+$('reset').onclick=()=>{HTMLFormElement.prototype.reset.call(F);update()};F.onsubmit=e=>{e.preventDefault();update()};update();
 </script></body></html>
