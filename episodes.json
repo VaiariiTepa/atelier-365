@@ -165,6 +165,48 @@
       "etat": "publication prévue",
       "description": "Prépare un plan de renommage cohérent, avec une date, un sujet et un numéro. Aucun fichier n’est modifié.",
       "application": "https://vaiariitepa.github.io/atelier-365/noms-en-ordre/"
+    },
+    {
+      "id": "017",
+      "slug": "recette-a-lechelle",
+      "titre": "Recette à l’échelle",
+      "date": "2026-12-21",
+      "heure_tahiti_prevue": "08:00",
+      "etat": "application en ligne",
+      "description": "Multiplie chaque quantité par le rapport entre les portions demandées et celles de départ.",
+      "application": "https://vaiariitepa.github.io/atelier-365/recette-a-lechelle/",
+      "reel": "https://www.facebook.com/reel/1179074848316223"
+    },
+    {
+      "id": "018",
+      "slug": "lecture-par-portion",
+      "titre": "Lecture par portion",
+      "date": "2026-12-21",
+      "heure_tahiti_prevue": "11:00",
+      "etat": "application en ligne",
+      "description": "Divise les quantités totales par le nombre de portions. Les unités restent inchangées.",
+      "application": "https://vaiariitepa.github.io/atelier-365/lecture-par-portion/",
+      "reel": "https://www.facebook.com/reel/1482186567438407"
+    },
+    {
+      "id": "019",
+      "slug": "total-colonne",
+      "titre": "Total colonne",
+      "date": "2026-12-21",
+      "heure_tahiti_prevue": "14:00",
+      "etat": "application en ligne",
+      "description": "Additionne une colonne et repère exactement quelles lignes n’ont pas été comptées.",
+      "application": "https://vaiariitepa.github.io/atelier-365/total-colonne/"
+    },
+    {
+      "id": "020",
+      "slug": "nuancier-lisible",
+      "titre": "Nuancier lisible",
+      "date": "2026-12-21",
+      "heure_tahiti_prevue": "17:00",
+      "etat": "application en ligne",
+      "description": "Compare le contraste d’un texte et de son fond, puis essaie-les sur une même carte.",
+      "application": "https://vaiariitepa.github.io/atelier-365/nuancier-lisible/"
     }
   ]
 }
