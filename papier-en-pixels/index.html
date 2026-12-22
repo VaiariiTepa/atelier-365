@@ -1,0 +1,63 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Obtiens la taille en pixels pour préparer ton visuel sans modifier ton fichier."><title>Papier en pixels · Atelier 365</title><style>*{box-sizing:border-box}html{color:#2d2640;background:#e7edf6;font:16px/1.5 system-ui,sans-serif;color-scheme:light}body{margin:0}main{margin:auto;max-width:70rem;padding:clamp(1rem,4vw,3rem)}a{color:#413369}:focus-visible{outline:3px solid #5b4b8a;outline-offset:4px}header{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap;margin:0 0 1rem}.brand{font-weight:800;text-decoration:none;letter-spacing:.03em}.id{padding:.25rem .7rem;border-radius:100px;background:#f9faff;font-size:.87rem;font-weight:750}.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:1.8rem;background:var(--pale);padding:clamp(1.25rem,5.5vw,3.5rem);box-shadow:inset 0 3px 0 #fffb,inset 0 -5px 0 #291d541a,0 12px 30px #2d264017;margin-bottom:1.5rem}.hero h1{font-size:clamp(2rem,6vw,4rem);letter-spacing:-.05em;line-height:1.05;margin:.15em 0 .35em;max-width:13ch}.hero p{margin:.3em 0;max-width:44ch}.eyebrow{font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:.12em}.paper{position:absolute;right:-.9rem;bottom:-1rem;border-radius:30%;transform:rotate(-12deg);height:clamp(5rem,18vw,12rem);aspect-ratio:1;display:grid;place-items:center;font-size:clamp(2.4rem,8vw,6rem);background:var(--accent);box-shadow:inset 0 5px 0 #fffb,0 8px 0 #67546250;z-index:-1;opacity:.68}.workspace{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:1rem}.panel{min-width:0;border-radius:1.6rem;background:#fbfbff;box-shadow:inset 0 -5px 0 #ddd9e9,0 8px 21px #33215c13;padding:clamp(1rem,3vw,1.7rem)}h2{font-size:1.3rem;line-height:1.2;margin:0 0 1rem}label{display:block;font-weight:750;margin-bottom:.25rem}small{display:block;color:#595169;margin:.2rem 0}.field{margin:0 0 .8rem}textarea,input:not([type=checkbox]){display:block;max-width:100%;width:100%;border:1px solid #c2becf;border-radius:.7rem;padding:.55rem .65rem;font:inherit;background:#fff;color:#2d2640}textarea{min-height:5.7em;resize:vertical}input[type=checkbox]{inline-size:1.12em;block-size:1.12em;accent-color:#5b4b8a;vertical-align:middle}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:1rem 0 .4rem}button{border:0;border-radius:.8rem;padding:.64rem .9rem;cursor:pointer;min-height:44px;font:700 1rem/1.2 system-ui;color:#2d2640;background:#eeecf6;box-shadow:inset 0 -.15rem 0 #2d26401a}button.primary{background:var(--accent)}button:disabled{opacity:.48;cursor:not-allowed}.result{min-height:7rem}.cards{display:grid;gap:.55rem}.chip{min-width:0;overflow-wrap:anywhere;background:#f0edf8;padding:.55rem .68rem;border-radius:.65rem}.chip strong{display:block}.big{display:block;font-size:2.4rem;line-height:1.05;letter-spacing:-.045em;margin-bottom:.45rem}ul{padding-inline-start:1.25rem}.chip ul{margin:.35rem 0}.msg{min-height:1.4em;margin:.2em 0;color:#652d45}.ok{color:#275a4d}.muted{color:#595169}.alert{color:#652d45}.result footer{font-size:.88rem;margin-top:1rem}.sources{margin-top:1.1rem;color:#595169}.skip{position:absolute;left:1rem;top:-9rem;background:white;padding:.5rem}.skip:focus{top:.3rem;z-index:3}.all{overflow-wrap:anywhere}[hidden]{display:none!important}@media(max-width:700px){.workspace{grid-template-columns:1fr}.hero p{max-width:34ch}.paper{opacity:.28}}@media(prefers-reduced-motion:no-preference){button{transition:transform .16s ease}button:active{transform:translateY(2px)}.paper{animation:show .7s cubic-bezier(.22,1,.36,1)}@keyframes show{from{transform:translateY(2rem) rotate(-19deg);opacity:.2}}}select{font:inherit;padding:.85rem;border-radius:16px;border:1px solid #9b8caa;background:#fffdf9;color:#2d2640;width:100%;margin-bottom:.9rem}select:focus-visible{outline:3px solid #574685;outline-offset:3px}:root{--accent:#f1b49f;--pale:#fae8e0}</style></head><body data-app="21" data-slug="papier-en-pixels"><a class="skip" href="#outil">Aller à l’outil</a><main><header><a class="brand" href="../">Atelier 365</a><span class="id">A021 · Gratuit · Sans compte</span></header><section class="hero"><p class="eyebrow">Préparer un fichier image</p><h1>Papier en pixels</h1><p>Obtiens la taille en pixels pour préparer ton visuel sans modifier ton fichier.</p><div class="paper" aria-hidden="true">🖨</div></section><div class="workspace" id="outil"><section class="panel"><h2>Ta saisie</h2><p class="muted">Choisis un format, une orientation et le nombre de pixels par pouce.</p><form id="tool" novalidate><label for="format">Format papier</label><select id="format"><option>A3</option><option selected>A4</option><option>A6</option></select><label for="orient">Orientation</label><select id="orient"><option selected>Portrait</option><option>Paysage</option></select><div class="field"><label for="ppi">Pixels par pouce</label><input id="ppi" type="number" value="300" min="30" max="2400" step="1" inputmode="numeric"></div><div class="actions"><button class="primary" type="submit">Calculer les pixels</button><button id="example-reset" type="button">Réinitialiser l’exemple</button></div><p id="message" class="msg" role="alert"></p></form></section><section class="panel result" aria-labelledby="result-head"><h2 id="result-head">Résultat</h2><div id="output" class="all" role="status" aria-live="polite"></div><div class="actions"><button id="save" type="button" disabled>Télécharger en texte</button></div><footer><p>Données traitées uniquement dans ce navigateur. Rien n’est envoyé ni sauvegardé par l’outil.</p><p>Formats A3, A4 et A6 vérifiés dans ISO/IEC 23385:2022. Calcul : millimètres × pixels par pouce ÷ 25,4, arrondi au pixel. Pas de marge ni fond perdu ajouté ; ton imprimeur donne les consignes finales.</p></footer></section></div><p class="sources">Pour aller plus loin : <a href="https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/printed-image-resolution.html">Adobe, définition de la résolution imprimée</a>.</p></main><script>'use strict';
+(function(g){
+const getRows=s=>String(s).split(/\r\n|\n|\r/).map((s,i)=>[s.trim(),i+1]).filter(x=>x[0]);
+const fail=s=>{throw Error(s)};
+const int=(v,lo,hi,label)=>{if(!/^\d+$/.test(String(v))||+v<lo||+v>hi)fail(label+' : saisis un entier de '+lo+' à '+hi+'.'); return +v;};
+function paper(p,orientation,d){
+ if(!['A4','A3','A6'].includes(p))fail('Choisis A3, A4 ou A6.');
+ if(!['Portrait','Paysage'].includes(orientation))fail('Choisis Portrait ou Paysage.');
+ const ppi=int(d,30,2400,'Résolution');
+ let [a,b]=({A3:[297,420],A4:[210,297],A6:[105,148]})[p]; if(orientation==='Paysage')[a,b]=[b,a];
+ return {width:Math.round(a*ppi/25.4),height:Math.round(b*ppi/25.4),a,b,ppi};
+}
+function agenda(t,s){
+ const limit=int(t,1,720,'Temps disponible'), ls=getRows(s);
+ if(!ls.length||ls.length>40)fail('Saisis de 1 à 40 points.');
+ let at=0;
+ const items=ls.map(([z,i])=>{const x=z.split(';').map(v=>v.trim());if(x.length!==2||!x[0]||x[0].length>150)fail('Ligne '+i+' : sujet ; minutes.');const m=int(x[1],1,720,'Ligne '+i+', durée');const start=at;at+=m;return {name:x[0],start,end:at};});
+ return {length:at,delta:limit-at,items};
+}
+function wrap(s,w){
+ const n=int(w,20,120,'Largeur');
+ if(String(s).length>10000)fail('Le texte est limité à 10 000 caractères.');
+ const chunks=String(s).trim().split(/(?:\r?\n[\t ]*){2,}/);
+ if(!chunks[0])fail('Colle un texte pour commencer.');
+ const len=s=>Array.from(s).length;let over=0,count=0;
+ const groups=chunks.map(p=>{let ls=[],line='';for(const k of p.trim().split(/\s+/)){const z=(line+' '+k).trim();if(line&&len(z)>n){ls.push(line);line=k;}else line=z; if(len(k)>n)over++;}if(line)ls.push(line);count+=ls.length;return ls;});
+ return {groups,count,over,text:groups.map(v=>v.join('\n')).join('\n\n')};
+}
+function stamp(s,i){
+ const f=String(s).match(/^(?:(\d{1,2}):)?(\d{1,2}):([0-5]\d)$/);
+ if(!f||(f[1]&&+f[2]>=60))fail(i+' : indique un repère au format m:ss ou h:mm:ss.');
+ return (+f[1]||0)*3600+(+f[2])*60+ +f[3];
+}
+function clock(s){const h=Math.floor(s/3600),m=Math.floor(s/60)%60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function chapters(d,s){
+ const total=stamp(d,'Durée totale'),ls=getRows(s);
+ if(ls.length<3||ls.length>100)fail('Saisis de 3 à 100 chapitres.');
+ const items=ls.map(([z,i])=>{const a=z.match(/^(\S+)\s+(.+)$/);if(!a||a[2].length>120)fail('Ligne '+i+' : repère puis titre (120 caractères maximum).');return {start:stamp(a[1],'Ligne '+i),title:a[2]};});
+ if(items[0].start!==0)fail('Le premier chapitre doit commencer à 00:00.');
+ for(let i=0;i<items.length;i++){const e=i+1<items.length?items[i+1].start:total;if(e-items[i].start<10)fail('Chapitre '+(i+1)+' : laisse au moins dix secondes jusqu’au repère suivant ou à la fin.');}
+ return {items,text:items.map(v=>clock(v.start)+' '+v.title).join('\n')};
+}
+const A={paper,agenda,wrap,chapters};
+if(typeof module==='object')module.exports=A;else g.DayThree=A;
+})(typeof globalThis==='object'?globalThis:this);
+</script><script>'use strict';
+const $=k=>document.getElementById(k),f=k=>$(k).value,A=DayThree,form=$('tool'),out=$('output'),msg=$('message'),save=$('save');let text='';
+const el=(tag,t)=>{const n=document.createElement(tag);n.textContent=t;return n};
+function card(label,detail){const c=el('div','');c.className='chip';c.append(el('strong',label),el('span',detail));return c;}
+function calc(event){if(event)event.preventDefault();out.replaceChildren();msg.textContent='';save.disabled=true;
+ try{
+  let a,big,view=[],plain=null,id=Number(document.body.dataset.app);
+  if(id===21){a=A.paper(f('format'),f('orient'),f('ppi'));big=a.width+' × '+a.height+' px';view=[['Papier',a.a+' × '+a.b+' mm'],['Résolution',a.ppi+' pixels par pouce']];}
+  else if(id===22){a=A.agenda(f('minutes'),f('lines'));big=a.delta>=0?a.delta+' min libres':(-a.delta)+' min de dépassement';view=a.items.map(x=>[x.name,x.start+' à '+x.end+' min']);}
+  else if(id===23){a=A.wrap(f('copy'),f('width'));big=a.count+' lignes';plain=a.text;const pre=el('pre',a.text);pre.className='chip';pre.style.whiteSpace='pre-wrap';pre.style.overflowWrap='anywhere';out.append(pre);if(a.over)view.push(['Mots au-delà de la largeur cible',String(a.over)]);}
+  else {a=A.chapters(f('duration'),f('marks'));big=a.items.length+' chapitres vérifiés';plain=a.text;view=a.items.map(x=>[x.title,Math.floor(x.start/60)+' min '+(x.start%60)+' s']);}
+  out.prepend(el('strong',big));out.firstElementChild.className='big';const stack=el('div','');stack.className='cards';stack.append(...view.map(([a,b])=>card(a,b)));out.append(stack);
+  text=plain??[big,...view.map(x=>x.join(' : '))].join('\n');save.disabled=false;
+ }catch(e){msg.textContent=e.message;out.append(el('p','Corrige la saisie puis réessaie.'));}
+}
+form.addEventListener('submit',calc);$('example-reset').addEventListener('click',()=>{form.reset();calc();});
+save.addEventListener('click',()=>{const a=el('a',''),url=URL.createObjectURL(new Blob([text+'\n'],{type:'text/plain;charset=utf-8'}));a.href=url;a.download=document.body.dataset.slug+'-resultat.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+calc();</script></body></html>

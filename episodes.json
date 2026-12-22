@@ -207,6 +207,46 @@
       "etat": "application en ligne",
       "description": "Compare le contraste d’un texte et de son fond, puis essaie-les sur une même carte.",
       "application": "https://vaiariitepa.github.io/atelier-365/nuancier-lisible/"
+    },
+    {
+      "id": "021",
+      "slug": "papier-en-pixels",
+      "titre": "Papier en pixels",
+      "date": "2026-12-22",
+      "heure": "08:00",
+      "description": "Obtiens la taille en pixels pour préparer ton visuel sans modifier ton fichier.",
+      "etat": "outil en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/papier-en-pixels/"
+    },
+    {
+      "id": "022",
+      "slug": "ordre-du-jour-minute",
+      "titre": "Ordre du jour minute",
+      "date": "2026-12-22",
+      "heure": "11:00",
+      "description": "Prépare un ordre du jour et vois ce qu’il reste avant la fin de la réunion.",
+      "etat": "outil en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/ordre-du-jour-minute/"
+    },
+    {
+      "id": "023",
+      "slug": "largeur-de-lecture",
+      "titre": "Largeur de lecture",
+      "date": "2026-12-22",
+      "heure": "14:00",
+      "description": "Mets en forme un texte brut en gardant les paragraphes et les mots entiers.",
+      "etat": "outil en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/largeur-de-lecture/"
+    },
+    {
+      "id": "024",
+      "slug": "reperes-de-chapitre",
+      "titre": "Repères de chapitre",
+      "date": "2026-12-22",
+      "heure": "17:00",
+      "description": "Vérifie tes chapitres avant de les coller dans la description de ta vidéo.",
+      "etat": "outil en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/reperes-de-chapitre/"
     }
   ]
 }
