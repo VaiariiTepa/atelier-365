@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width,initial-scale=1" name="viewport">
+  <meta name="description" content="Écris un événement local et télécharge un fichier calendrier .ics, sans compte ni invitation.">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#234940">
+  <title>Petit éditeur de calendrier .ics · Atlas Idea</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="calendar.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#title">Aller à l’éditeur</a>
+<header class="identity">
+  <span class="maker"><span class="atlas-seal" aria-hidden="true">A</span>Atlas Idea</span>
+  <span class="index"><b>026</b> / Outil de poche</span>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="heading">
+    <div>
+      <p class="kicker"><span aria-hidden="true"></span> Agenda de poche</p>
+      <h1 id="heading">Un créneau,<br><em>un fichier .ics.</em></h1>
+      <p class="lead">Crée un événement à importer dans ton agenda. Sans compte, sans envoyer d’invitation.</p>
+    </div>
+    <div class="hero-packet" aria-hidden="true"><span>AGENDA<br>PERSONNEL</span><strong>.ics</strong><small>FICHIER LOCAL</small></div>
+  </section>
+  <div class="workspace">
+    <div class="paper">
+      <form id="editor" novalidate>
+        <div class="row-head">
+          <div><p class="kicker short">FICHE 01</p><h2>Ton événement</h2></div>
+          <button class="quiet" id="demo" type="button">Charger l’exemple</button>
+        </div>
+        <label class="field" for="title">
+          <span>Nom de l’événement <span class="required-dot" aria-hidden="true">•</span></span>
+          <input id="title" name="title" placeholder="Ex. Pause lecture" maxlength="240" required autocomplete="off" aria-describedby="title-error">
+        </label>
+        <p class="field-error" id="title-error" hidden></p>
+        <fieldset>
+          <legend><span class="legend-num" aria-hidden="true">1</span> Début</legend>
+          <div class="datetime">
+            <label class="field" for="startDate"><span>Date de début</span><input type="date" min="1900-01-01" max="9999-12-31" id="startDate" name="startDate" required aria-describedby="startDate-error"></label>
+            <label class="field" for="startTime"><span>Heure de début</span><input type="time" step="60" id="startTime" name="startTime" required aria-describedby="startTime-error"></label>
+          </div>
+          <p class="field-error" id="startDate-error" hidden></p>
+          <p class="field-error" id="startTime-error" hidden></p>
+        </fieldset>
+        <fieldset>
+          <legend><span class="legend-num" aria-hidden="true">2</span> Fin</legend>
+          <div class="datetime">
+            <label class="field" for="endDate"><span>Date de fin</span><input type="date" min="1900-01-01" max="9999-12-31" id="endDate" name="endDate" required aria-describedby="endDate-error time-hint"></label>
+            <label class="field" for="endTime"><span>Heure de fin</span><input type="time" step="60" id="endTime" name="endTime" required aria-describedby="endTime-error time-hint"></label>
+          </div>
+          <p class="field-error" id="endDate-error" hidden></p>
+          <p class="field-error" id="endTime-error" hidden></p>
+          <p class="hint" id="time-hint">Après minuit, change aussi la date de fin.</p>
+        </fieldset>
+        <details class="optional" id="details">
+          <summary>Ajouter un lieu ou des notes <span>Facultatif</span></summary>
+          <div class="optional-body">
+            <label class="field" for="place"><span>Lieu</span><input id="place" name="place" autocomplete="off" maxlength="240" placeholder="Ex. Salle de lecture" aria-describedby="place-error"></label>
+            <p class="field-error" id="place-error" hidden></p>
+            <label class="field" for="notes"><span>Notes</span><textarea id="notes" name="notes" rows="3" maxlength="3000" placeholder="Un détail à ne pas oublier." aria-describedby="notes-error"></textarea></label>
+            <p class="field-error" id="notes-error" hidden></p>
+          </div>
+        </details>
+        <div class="download-row">
+          <p class="export-hint" id="export-hint">Heure locale, sans fuseau. Vérifie-la après l’import.</p>
+          <button class="download" type="submit" aria-describedby="export-hint"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Télécharger le fichier .ics</button>
+          <p class="notice" id="notice" role="status"></p>
+          <p class="top-error" id="top-error" role="alert" hidden></p>
+        </div>
+      </form>
+    </div>
+    <aside class="sidebar" aria-labelledby="preview-title">
+      <section class="ticket">
+        <div class="ticket-top"><span id="preview-title">APERÇU</span><small>UN ÉVÉNEMENT</small></div>
+        <p class="ticket-title" id="preview-name">Ton événement</p>
+        <dl class="ticket-dates">
+          <div><dt>Début</dt><dd id="preview-start">—</dd></div>
+          <div><dt>Fin</dt><dd id="preview-end">—</dd></div>
+        </dl>
+        <p class="ticket-place" id="preview-place" hidden></p>
+        <p class="badge"><span aria-hidden="true"></span> Heure locale, sans fuseau</p>
+      </section>
+      <section class="explain"><h2>Une heure locale</h2>
+        <p>11 h est écrit comme 11 h, sans lien avec Tahiti, Paris ou un autre fuseau. L’agenda importateur peut appliquer son propre réglage. Vérifie l’heure après l’import.</p>
+        <p>Pour un rendez-vous simultané entre deux fuseaux, cet outil n’est pas adapté.</p>
+        <details class="how"><summary>Où ouvrir le fichier ?</summary><p>Dans ton agenda, choisis <b>Importer</b> ou ouvre le fichier <code>.ics</code> selon ton appareil. Rien n’est ajouté tant que tu n’importes pas le fichier.</p></details>
+      </section>
+    </aside>
+  </div>
+  <noscript><p class="top-error">Active JavaScript pour créer le fichier sur cet appareil.</p></noscript>
+</main>
+<footer class="end">
+  <p>Tout est créé ici, sans envoi ni stockage par Atlas Idea. Le fichier reste sur ton appareil.</p>
+  <a href="https://www.rfc-editor.org/rfc/rfc5545.html#section-3.3.5" rel="noreferrer">Format iCalendar · RFC 5545</a>
+</footer>
+</body>
+</html>

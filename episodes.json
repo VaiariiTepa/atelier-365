@@ -247,6 +247,46 @@
       "description": "Vérifie tes chapitres avant de les coller dans la description de ta vidéo.",
       "etat": "outil en ligne ; diffusion à vérifier",
       "application": "https://vaiariitepa.github.io/atelier-365/reperes-de-chapitre/"
+    },
+    {
+      "id": "025",
+      "slug": "comparer-deux-abonnements",
+      "titre": "Comparer deux abonnements",
+      "heure_tahiti_prevue": "08:00",
+      "description": "Compare deux offres sur douze mois, promotion et frais inclus.",
+      "date": "2026-12-23",
+      "etat": "outil à vérifier en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/comparer-deux-abonnements/"
+    },
+    {
+      "id": "026",
+      "slug": "petit-editeur-ics",
+      "titre": "Petit éditeur de calendrier .ics",
+      "heure_tahiti_prevue": "11:00",
+      "description": "Prépare un fichier calendrier local à importer, sans expédier d’invitation.",
+      "date": "2026-12-23",
+      "etat": "outil à vérifier en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/petit-editeur-ics/"
+    },
+    {
+      "id": "027",
+      "slug": "intervalles-a-loreille",
+      "titre": "Intervalles à l’oreille",
+      "heure_tahiti_prevue": "14:00",
+      "description": "Écoute deux notes l’une après l’autre puis ensemble pour distinguer les intervalles.",
+      "date": "2026-12-23",
+      "etat": "outil à vérifier en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/intervalles-a-loreille/"
+    },
+    {
+      "id": "028",
+      "slug": "sous-titres-au-controle",
+      "titre": "Sous-titres au contrôle",
+      "heure_tahiti_prevue": "17:00",
+      "description": "Repère les chevauchements, temps invalides et passages à relire dans un fichier SRT.",
+      "date": "2026-12-23",
+      "etat": "outil à vérifier en ligne ; diffusion à vérifier",
+      "application": "https://vaiariitepa.github.io/atelier-365/sous-titres-au-controle/"
     }
   ]
 }

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5edd9">
+  <meta name="description" content="Écoute la distance entre deux notes, l’une après l’autre ou ensemble. Un atelier d’oreille gratuit, sans micro et sans compte.">
+  <title>Intervalles à l’oreille · Atlas Idea</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#commandes">Aller aux commandes</a>
+  <main class="workspace">
+    <header class="intro">
+      <div class="imprint">
+        <span class="wordmark">
+          <svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="2" y="2" width="24" height="24" rx="4" fill="currentColor"/><path d="M7 20L14 7l7 13M10 15h8" stroke="#f5edd9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Atlas Idea
+        </span>
+        <span class="serial">Fiche <b>027</b></span>
+      </div>
+      <p class="kicker"><span aria-hidden="true"></span> Atelier d’oreille</p>
+      <h1>Intervalles à l’oreille<span class="point" aria-hidden="true">.</span></h1>
+      <p class="summary">Écoute la distance entre deux notes. Joue-les à la suite, puis ensemble.</p>
+    </header>
+
+    <section class="instrument" aria-label="Comparateur musical">
+      <div class="controls" id="commandes" tabindex="-1">
+        <div class="control">
+          <label for="root-note">Note de départ</label>
+          <div class="select-wrap">
+            <select id="root-note">
+              <option value="60" selected>Do 4</option>
+            </select>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div class="control">
+          <label for="interval-size">Intervalle</label>
+          <div class="select-wrap">
+            <select id="interval-size">
+              <option value="7" selected>Quinte juste</option>
+            </select>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <section class="ear-card" aria-label="Notes et écart sélectionnés">
+        <div class="interval-head">
+          <p class="section-label">L’intervalle choisi</p>
+          <p class="distance" id="distance">7 demi-tons</p>
+        </div>
+        <h2 id="result-name">Quinte juste</h2>
+        <div class="note-pair">
+          <div class="pitch pitch-a" id="pitch-card-a">
+            <span class="pitch-role"><span class="pitch-indicator" aria-hidden="true">1</span> Départ</span>
+            <strong id="pitch-a" class="pitch-name">Do 4</strong>
+            <span class="frequency" id="hz-a">261,63 Hz</span>
+          </div>
+          <div class="pitch pitch-b" id="pitch-card-b">
+            <span class="pitch-role"><span class="pitch-indicator" aria-hidden="true">2</span> Arrivée</span>
+            <strong id="pitch-b" class="pitch-name">Sol 4</strong>
+            <span class="frequency" id="hz-b">392,00 Hz</span>
+          </div>
+        </div>
+        <div class="ruler" aria-hidden="true">
+          <div class="ticks" id="ticks"></div>
+          <div class="rule-scale"><span>Départ</span><span>1 octave</span></div>
+        </div>
+        <div class="transport" aria-label="Modes d’écoute">
+          <button class="play-button sequence" id="play-sequence" type="button">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5" cy="15" r="2.4" fill="currentColor"/><circle cx="18" cy="7" r="2.4" fill="currentColor"/><path d="M9 15h3m0-8h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            À la suite
+          </button>
+          <button class="play-button harmonic" id="play-harmonic" type="button">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="16.5" r="2.4" fill="currentColor"/><circle cx="10" cy="7.5" r="2.4" fill="currentColor"/><path d="M14.5 7.5h2v9h-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Ensemble
+          </button>
+        </div>
+        <div class="playback">
+          <p class="feedback" id="feedback" role="status" aria-live="polite" aria-atomic="true">Le son démarre seulement à ta demande.</p>
+          <button class="stop" id="stop" type="button" disabled>Arrêter</button>
+        </div>
+        <span id="announcement" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></span>
+      </section>
+
+      <details class="learn">
+        <summary>Comprendre l’écart</summary>
+        <p>Un demi-ton est le pas entre deux touches voisines, blanches ou noires. Ici, l’octave est divisée en douze demi-tons égaux et le La 4 vaut 440 Hz.</p>
+        <p>Rapport des fréquences arrivée ÷ départ : <strong id="ratio">1,4983</strong>. L’orthographe des notes suit l’intervalle choisi : par exemple, Do → Fa dièse est une quarte augmentée (triton).</p>
+      </details>
+      <noscript><p class="noscript">Active JavaScript pour changer les notes et lancer l’écoute. Aucun compte ni microphone n’est nécessaire.</p></noscript>
+    </section>
+    <footer><span>Une fiche Atlas Idea</span><span>Sans compte ni micro</span></footer>
+  </main>
+</body>
+</html>

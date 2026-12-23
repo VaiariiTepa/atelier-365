@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Vérifie les timecodes, les chevauchements et le rythme de lecture d’un SRT, dans ton navigateur.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Sous-titres au contrôle · Atlas-idea</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./srt.js"></script>
+  <script defer src="./ui.js"></script>
+</head>
+<body>
+  <a class="skip" href="#controle">Aller au contrôle</a>
+  <header class="top shell">
+    <p class="wordmark"><span class="brand-icon" aria-hidden="true"><i></i><i></i></span> ATLAS<span class="logo-dash">–</span>IDEA</p>
+    <p class="top-chip">OUTIL DE MONTAGE <span aria-hidden="true"> / </span> A028</p>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="titre">
+      <div class="hero-copy">
+        <p class="kicker"><span class="deco-dot" aria-hidden="true"></span> ATELIER SOUS-TITRAGE <span aria-hidden="true"> / </span> .SRT</p>
+        <h1 id="titre">Sous-titres<br>au contrôle<span aria-hidden="true">.</span></h1>
+        <p class="lede">Repère les timecodes erronés, les sous-titres qui se chevauchent et ceux qui défilent trop vite.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-rule"><span>00:01</span><span>00:02</span><span>00:03</span><span>00:04</span></div>
+        <div class="art-track"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="art-caption art-caption-a">01</div><div class="art-caption art-caption-b">02</div>
+        <div class="art-pointer"></div><div class="art-callout">CHEVAUCHEMENT</div>
+      </div>
+    </section>
+    <p class="privacy"><span class="privacy-dot" aria-hidden="true"></span><strong>Analysé sur cet appareil.</strong><span> Pas de compte, pas d’envoi, aucune réécriture.</span></p>
+    <div class="bench" id="controle">
+      <section class="panel input-panel" aria-labelledby="entrée">
+        <div class="panel-head">
+          <div><p class="step">01 / ENTRÉE</p><h2 id="entrée">Colle ton SRT</h2></div>
+          <button type="button" class="ghost" id="example" aria-describedby="modele">Essayer un exemple</button>
+        </div>
+        <form id="form" novalidate>
+          <label class="sr" for="source">Contenu du fichier SRT</label>
+          <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" translate="no"
+            aria-describedby="modele" placeholder="1&#10;00:00:01,000 --> 00:00:03,000&#10;La capsule commence."></textarea>
+          <p class="field-help" id="modele">Colle le texte brut, avec une ligne vide entre les blocs. Exemple disponible quand le champ est vide.</p>
+          <div class="thresholdRow">
+            <label for="threshold">Repère de lecture <small>(caractères par seconde)</small></label>
+            <input class="threshold" id="threshold" value="17" inputmode="decimal" spellcheck="false" autocomplete="off" type="text" aria-describedby="threshold-help" maxlength="7">
+          </div>
+          <p class="field-help" id="threshold-help">De 1 à 60. Réglable selon ton projet et ton public : ce n’est pas une norme.</p>
+          <button type="submit" class="primary">Analyser le SRT <svg aria-hidden="true" focusable="false" class="submit-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 15 15 4m-8 0h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </form>
+      </section>
+      <section class="panel result-panel" aria-labelledby="diagnostic">
+        <div class="panel-head"><div><p class="step">02 / SORTIE</p><h2 id="diagnostic">Diagnostic</h2></div><span class="result-badge" id="result-badge">PRÊT</span></div>
+        <p id="announce" class="sr" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div id="results"><div class="empty-state"><span class="mark" aria-hidden="true">SRT</span><p>Colle ton SRT, puis lance l’analyse.</p><small>Le diagnostic apparaîtra ici sans modifier ta saisie.</small></div></div>
+      </section>
+    </div>
+    <details class="method">
+      <summary>Ce que l’outil mesure, et ses limites</summary>
+      <p>Le format contrôlé est le SRT courant : un numéro, des timecodes <code>HH:MM:SS,mmm</code>, puis le texte. Une fin identique au début du bloc suivant ne constitue pas un chevauchement. Le diagnostic donne un exemple de chevauchement par bloc concerné, pas toutes les paires possibles.</p>
+      <p>Le repère divise le nombre de caractères visibles par la durée. Les espaces à l’intérieur d’une réplique et la ponctuation comptent ; les sauts de ligne deviennent des espaces. Les balises courantes <code>b</code>, <code>i</code>, <code>u</code>, <code>s</code> et <code>font</code> sont ignorées par le calcul uniquement. L’outil ne corrige pas le texte, ne traduit pas, et ne juge pas la synchronisation avec la vidéo.</p>
+      <p>Références : <a href="https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml">fiche SubRip, Library of Congress</a> ; <a href="https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351577-French-France-Timed-Text-Style-Guide">guide de sous-titrage français, Netflix</a> (§ I.19). Le chiffre par défaut est un repère inspiré de ce second guide, pas une validation Netflix, une obligation ni une norme universelle.</p>
+    </details>
+  </main>
+  <footer class="shell footer"><span>Atlas-idea <span aria-hidden="true">/</span> Atelier montage</span><span>Vérification locale · SRT</span></footer>
+</body>
+</html>
